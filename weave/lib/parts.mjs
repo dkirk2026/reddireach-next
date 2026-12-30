@@ -8,7 +8,7 @@ export const actions = (second = ['See how it works', '#how']) => `<div class="a
 export const heading = (title, lead = '', cls = '') => `<div class="heading ${cls}"><h2>${title}</h2>${lead && `<p class="lead">${lead}</p>`}</div>`
 export const ground = (name, inside, cls = '') => `<div class="ground ${name} ${cls}">${inside}</div>`
 export const serviceSign = (s, size = 22) => `<span class="sign-icon">${s.sign ? logo(s.sign, size) : icon('link', size)}</span>`
-export const wordmark = '<img class="mark" src="../assets/logos/mark.png" alt="" width="34" height="34"><img class="word" src="../assets/logos/word.png" alt="ReddiReach" height="15">'
+export const wordmark = '<img class="mark" src="../assets/logos/mark.png" alt="" width="34" height="34"><img class="word" src="../assets/logos/word.png" alt="ReddiReach" width="128" height="15">'
 
 export const header = (services = SERVICES) => `<header class="top"><div class="wrap"><a class="brand" href="${LINKS.home}">${wordmark}</a>
   <nav class="menu" aria-label="Main"><details class="fly"><summary>Services${icon('down', 14)}</summary><div>${services.map(s => `<a href="${LINKS[s.id]}">${serviceSign(s)}<span><b>${s.name}</b><small>${s.line}</small></span></a>`).join('')}</div></details><a href="#pricing">Pricing</a><a href="${LINKS.about}">About</a><a href="${LINKS.blog}">Blog</a><a href="${LINKS.checklist}">GEO checklist</a></nav>

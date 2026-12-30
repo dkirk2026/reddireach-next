@@ -15,12 +15,15 @@ const ANALYTICS = `<script async src="https://www.googletagmanager.com/gtag/js?i
   + `if(h==='calendly.com'||h.endsWith('.calendly.com'))gtag('event','book_call',{link_url:a.getAttribute('href'),page_path:location.pathname})},true)</script>`
 
 const NOINDEX = '<meta name="robots" content="noindex">'
+const PRELOAD = '<link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>'
+const FIRST_STYLE = '<link rel="stylesheet"'
 const PAGE_LINK = /href="(weave(?:-[a-z0-9-]+)?\.html)(#[^"]*)?"/g
 const SITE_LINK = /(<a [^>]*href=")https:\/\/(?:www\.)?reddireach\.com(\/[^"]*)?"/g
 
 export function toLive(html, index = true) {
   const at = html.indexOf('</head>')
-  const top = (index ? html.slice(0, at).replace(NOINDEX, '') : html.slice(0, at)) + ANALYTICS
+  const head = (index ? html.slice(0, at).replace(NOINDEX, '') : html.slice(0, at)).replace(FIRST_STYLE, PRELOAD + FIRST_STYLE)
+  const top = head + ANALYTICS
   const rest = html.slice(at)
     .replace(PAGE_LINK, (all, file, place) => `href="${livePath(file)}${place || ''}"`)
     .replace(SITE_LINK, (all, start, path) => `${start}${path || '/'}"`)

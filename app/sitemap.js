@@ -3,6 +3,7 @@ import { publishedPostFilter } from '@/data/blog-migration.mjs';
 import { authors } from '@/data/authors';
 import { authorPath } from '@/lib/authors';
 import weavePages from '@/weave/pages.json';
+import { sitemapEntries } from '@/lib/sitemap';
 
 const SITE = 'https://www.reddireach.com';
 
@@ -11,25 +12,13 @@ const SITE = 'https://www.reddireach.com';
 export const revalidate = 3600;
 
 export default async function sitemap() {
-  // The new site's fixed pages (weave/pages.json, 30 Dec 2026), then the blog and the founders' pages.
-  const staticRoutes = [
-    ...weavePages.map((page) => (page.path === '/' ? '' : page.path)),
-    '/blog',
-    ...authors.map(authorPath),
-  ].map((path) => ({ url: `${SITE}${path}`, lastModified: new Date() }));
-
   let posts = [];
   try {
-    const slugs = await sanityFetch(
+    posts = (await sanityFetch(
       `*[${publishedPostFilter}]{ "slug": slug.current, "updated": coalesce(contentUpdatedAt, _updatedAt) }`
-    );
-    posts = (slugs || []).map((p) => ({
-      url: `${SITE}/blog/${p.slug}`,
-      lastModified: p.updated ? new Date(p.updated) : new Date(),
-    }));
+    )) || [];
   } catch (e) {
-    // If Sanity is unreachable at build, ship the static routes only.
+    // If Sanity is unreachable at build, ship the fixed pages only.
   }
-
-  return [...staticRoutes, ...posts];
+  return sitemapEntries({ site: SITE, pages: weavePages, authorPaths: authors.map(authorPath), posts });
 }
