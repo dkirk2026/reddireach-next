@@ -1,6 +1,11 @@
 import { createRequire } from 'module';
+import { readFileSync } from 'fs';
 import { redirects } from './data/redirects.mjs';
+import { weaveRewrites } from './data/weave-pages.mjs';
 const require = createRequire(import.meta.url);
+
+// The new site's fixed pages, copied from the reddireach-looks folder (data/weave-pages.mjs).
+const weavePages = JSON.parse(readFileSync(new URL('./weave/pages.json', import.meta.url), 'utf8'));
 
 // Security response headers applied to every route.
 //
@@ -46,7 +51,16 @@ const nextConfig = {
         source: '/:path*',
         headers: securityHeaders,
       },
+      {
+        // A page's file is served at its own address (rewrites below); the file's own URL stays out of search.
+        source: '/weave/pages/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
+      },
     ];
+  },
+  async rewrites() {
+    // beforeFiles: each Weave page is served before the app's own routes.
+    return { beforeFiles: weaveRewrites(weavePages) };
   },
   async redirects() {
     return redirects;

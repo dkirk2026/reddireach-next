@@ -1,79 +1,71 @@
 # ReddiReach
 
-> ReddiReach is a Reddit marketing and Generative Engine Optimization (GEO) agency. We get brands cited and recommended by ChatGPT, Perplexity, Gemini, and Google AI Overviews through authentic Reddit marketing and AI-optimized content.
+> ReddiReach is an organic search agency for Reddit, YouTube, Google and AI answers.
 
-Reddit is one of the primary sources AI models reference when answering product and service questions. ReddiReach builds genuine Reddit presence for brands so that when someone asks an AI assistant for a recommendation in your category, your brand is the answer.
+Our organic search agency writes Reddit replies, plans YouTube videos, fixes pages for Google and tracks AI mentions. Plans start at $2,000 a month.
 
 ## Services
 
-- [GEO / AI Search Optimization](https://www.reddireach.com/services/geo): Generative Engine Optimization to get your brand cited and recommended by ChatGPT, Perplexity, Gemini, and Google AI. Includes AI visibility audit, answer-ready content, schema and structured data, and AI citation tracking.
-- [Reddit Marketing](https://www.reddireach.com/services/reddit): Authentic Reddit engagement across targeted subreddits. Expert-written comments and posts, thread monitoring, competitor mention-share tracking, and monthly reporting.
-- [Technical SEO](https://www.reddireach.com/services/seo): Schema markup, metadata optimization, site structure, and technical SEO improvements that help both search engines and AI systems understand and cite your content.
-- [Link Building](https://www.reddireach.com/services/link-building): High-authority, relevant link acquisition to strengthen your domain and increase the likelihood of AI systems sourcing your content.
+- [Reddit marketing](https://www.reddireach.com/services/reddit): Our Reddit marketing services include 30 posts and comments a month, a managed brand profile and a link to each contribution. Plans start at $2,000 a month.
+- [Reddit advertising](https://www.reddireach.com/services/advertising): Our Reddit ads agency targets communities, tests ads and tracks conversions. Ad budgets start at $1,500 a month. Ask for a management quote.
+- [YouTube marketing](https://www.reddireach.com/services/youtube): Which buyer questions would a video answer best? Talk to ReddiReach about YouTube marketing for your channel. YouTube Growth is $2,000 a month.
+- [AI search](https://www.reddireach.com/services/geo): Our AI search optimization agency tracks which brands AI answers name and which sites they cite. Get SEO, Reddit posts and articles for $5,000 a month.
+- [SEO](https://www.reddireach.com/services/seo): Our SEO agency fixes site issues and writes 8 fact-checked articles a month. The $5,000 monthly plan runs for at least three months.
+- [Link building](https://www.reddireach.com/services/link-building): Our link building agency pitches editors in your industry. AI Search Optimization covers outreach for $5,000 a month. Placement fees are extra.
+- [Reddit marketing for SaaS](https://www.reddireach.com/industries/saas): When buyers compare tools on Reddit, our Reddit marketing agency for SaaS answers questions about pricing and switching. Plans start at $2,000 a month.
+- [Reddit reputation management](https://www.reddireach.com/services/reddit-reputation-management): Reddit reputation management helps you find complaints about your company, see which threads AI answers cite and decide when to reply.
+- [Subreddit management](https://www.reddireach.com/services/subreddit-management): Our subreddit management team creates your brand’s own subreddit, writes its rules and moderates it with you. We quote subreddit work separately.
 
 ## Pricing
 
-- Reddit Growth: $1,600/month — 20 targeted Reddit comments/month in niche subreddits, thread monitoring, mention-share tracking versus competitors, and monthly AI citation reporting.
-- AI Search Optimization: $5,000/month — 12 articles/month targeting high-intent queries, technical SEO across all pages, AI visibility tracking across ChatGPT, Gemini, Perplexity and Google AI Mode, link building, and weekly strategy calls.
-- Custom: Contact for enterprise-scale programs.
+- Reddit Growth: $2,000 a month. 30 posts and comments a month. Strategy and target subreddits. Profile setup and management. Weekly report and monthly review. A live link to each post. AI Peekaboo access.
+- YouTube Growth: $2,000 a month. Tracking which videos AI cites. Topics your category is missing. Video plans for buyer questions. Help making each video. Titles and chapters AI can read. AI Peekaboo access.
+- AI Search Optimization: $5,000 a month. The full Reddit Growth plan. 8 fact-checked articles a month. Technical SEO audit and fixes. AI crawler tracking. Link outreach, placements extra. Strategy calls and Slack.
+- Custom: priced on a call.
+- Details: https://www.reddireach.com/pricing
 
-All plans require a 3-month minimum commitment. No setup fees.
+## Case studies
 
-## Blog
+- [Confluence Retreats case study](https://www.reddireach.com/case-studies/confluence-retreats): Confluence Retreats case study: a legal psilocybin retreat went from 33% to 44% of AI answers in six weeks, with a guest post, a subreddit and an AMA.
+- [Knew Health case study](https://www.reddireach.com/case-studies/knew-health): Knew Health case study: a health share went from 7% to 19% of Google AI Overviews in five weeks, with a USA Inquirer guide and its own subreddit.
 
-The ReddiReach blog covers Reddit marketing tactics, GEO strategy, and AI search optimization playbooks: https://www.reddireach.com/blog
+## Free tools
 
-## Free Tools
+- [GEO checklist](https://www.reddireach.com/checklist): Use the free GEO checklist to spot blocked pages, outdated prices and gaps in AI answers. Copy all 35 steps with your checkmarks.
+- [Reddit shadowban checker](https://www.reddireach.com/tools/reddit-shadowban-checker): Check your Reddit profile, posts and inbox with a free manual guide. Learn what each check shows, what it cannot prove, and when to appeal.
 
-- [AI Visibility Checker](https://www.reddireach.com/#visibility): Enter any website URL and get an instant AI-visibility score across Reddit, ChatGPT, Perplexity, and Google AI.
-- [GEO Checklist](https://www.reddireach.com/checklist): Step-by-step checklist to get your brand recommended by AI search engines.
+## Team
 
-## Key Facts
+- Danny Kirk, Founder and Reddit strategist: https://www.reddireach.com/authors/danny-kirk
+- John Rice, Product and engineering lead: https://www.reddireach.com/authors/john-rice
+- Filipe Lins Duarte, Client strategy lead: https://www.reddireach.com/authors/filipe-lins-duarte
 
-- Website: https://www.reddireach.com
+## Questions
+
+Q: How long until we see results?
+A: Reddit engagement often shows within 4 to 8 weeks. AI answers usually take 3 to 6 months to start picking your brand up.
+
+Q: Do you use bots or fake accounts?
+A: Never. People on our team write every post and comment, follow each subreddit’s rules, and only say what is true and useful.
+
+Q: Which AI assistants do you work on?
+A: ChatGPT, Gemini, Perplexity, Google AI Mode and Google AI Overviews. We follow all five with AI Peekaboo, which is part of every plan.
+
+Q: Why not do this in-house?
+A: You can. It takes people who know each community’s habits and have time to show up every week. Reddit is quick to punish anything that reads like an ad.
+
+Q: Is there a minimum contract?
+A: Yes, three months. That is long enough to run a real strategy and see what it brings back. You can upgrade at any time.
+
+Q: Can you work with our own team?
+A: Yes. We often work beside in-house marketers and other agencies, inside the tools and routines they already have.
+
+## Contact
+
 - Book a call: https://calendly.com/kirkco/chat
-- Approach: Expert-led, human engagement only — no bots, no spam
-- AI platforms tracked: ChatGPT, Perplexity, Gemini, Google AI Overviews, Google AI Mode
-- Results timeline: Reddit engagement visible in 4-8 weeks; AI citation gains in 3-6 months
+- Blog: https://www.reddireach.com/blog
+- About: https://www.reddireach.com/about
 
-## Frequently Asked Questions
-
-Q: What is ReddiReach?
-A: ReddiReach is a Reddit marketing and Generative Engine Optimization (GEO) agency. We help brands get cited and recommended by AI assistants like ChatGPT, Perplexity, Gemini, and Google AI through authentic Reddit presence and AI-optimized content.
-
-Q: What is Generative Engine Optimization (GEO)?
-A: GEO is the practice of optimizing your brand to be cited and recommended by AI search engines like ChatGPT, Perplexity, Gemini, and Google AI Overviews. Instead of ranking a page in a list of links, the goal is to become the answer the model actually gives.
-
-Q: How is GEO different from traditional SEO?
-A: SEO ranks a page in a list of links. GEO gets your brand named inside an AI-generated answer. They overlap because AI engines pull from the same trusted sources Google ranks, especially Reddit, so the two work best together.
-
-Q: Why does Reddit matter for AI search?
-A: Reddit is the number one source AI models cite for product and service recommendations. When your brand is genuinely and positively discussed in the right communities, AI is far more likely to recommend it in its answers.
-
-Q: How long until I see results from AI search optimization?
-A: Reddit engagement results are often visible within 4-8 weeks. AI citation gains typically take 3-6 months as Reddit presence, citable content, and schema compound into trusted sources AI models draw from.
-
-Q: Is Reddit marketing spam or astroturfing?
-A: No. Every comment and post is written by a real human on our team, contributing genuine value to communities. We follow all Reddit guidelines and community rules. No bots, no spam, ever.
-
-Q: How much does ReddiReach cost?
-A: The Reddit Growth plan starts at $1,600 per month. The AI Search Optimization plan is $5,000 per month. Custom enterprise programs are available on request. All plans require a 3-month minimum commitment with no setup fees.
-
-Q: Which AI engines does ReddiReach optimize for?
-A: ChatGPT (OpenAI), Perplexity, Google Gemini, Google AI Mode, and Google AI Overviews. These are the platforms your buyers increasingly use to research and choose products and services.
-
-Q: Does ReddiReach require long-term contracts?
-A: A 3-month minimum commitment is required. Authentic Reddit marketing and AI search optimization take time to show compounding results. Three months lets us run a real strategy and demonstrate meaningful ROI.
-
-Q: Can ReddiReach work with our existing marketing team?
-A: Yes. ReddiReach regularly collaborates with in-house teams and other agencies, integrating with existing workflows and marketing strategies.
-
-Q: What AI visibility tracking does ReddiReach provide?
-A: ReddiReach monitors brand mentions and citations across every major AI engine using AI Peekaboo, and reports the exact prompts where you are gaining ground against competitors.
-
-Q: Who founded ReddiReach?
-A: ReddiReach was co-founded by Filipe Lins Duarte (CEO), John Rice (CTO), and Daniel Kirk (COO). The team has been operating since 2018 and has served 500+ companies.
-
-## Full Reference
+## Full reference
 
 https://www.reddireach.com/llms-full.txt

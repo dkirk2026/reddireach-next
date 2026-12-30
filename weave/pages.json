@@ -1,0 +1,78 @@
+[
+ {
+  "path": "/",
+  "file": "home.html"
+ },
+ {
+  "path": "/services/reddit",
+  "file": "services-reddit.html"
+ },
+ {
+  "path": "/services/advertising",
+  "file": "services-advertising.html"
+ },
+ {
+  "path": "/services/youtube",
+  "file": "services-youtube.html"
+ },
+ {
+  "path": "/services/geo",
+  "file": "services-geo.html"
+ },
+ {
+  "path": "/services/seo",
+  "file": "services-seo.html"
+ },
+ {
+  "path": "/services/link-building",
+  "file": "services-link-building.html"
+ },
+ {
+  "path": "/industries/saas",
+  "file": "industries-saas.html"
+ },
+ {
+  "path": "/services/reddit-reputation-management",
+  "file": "services-reddit-reputation-management.html"
+ },
+ {
+  "path": "/services/subreddit-management",
+  "file": "services-subreddit-management.html"
+ },
+ {
+  "path": "/pricing",
+  "file": "pricing.html"
+ },
+ {
+  "path": "/about",
+  "file": "about.html"
+ },
+ {
+  "path": "/case-studies/confluence-retreats",
+  "file": "case-studies-confluence-retreats.html"
+ },
+ {
+  "path": "/case-studies/knew-health",
+  "file": "case-studies-knew-health.html"
+ },
+ {
+  "path": "/checklist",
+  "file": "checklist.html"
+ },
+ {
+  "path": "/privacy",
+  "file": "privacy.html"
+ },
+ {
+  "path": "/terms",
+  "file": "terms.html"
+ },
+ {
+  "path": "/cookies",
+  "file": "cookies.html"
+ },
+ {
+  "path": "/tools/reddit-shadowban-checker",
+  "file": "tools-reddit-shadowban-checker.html"
+ }
+]

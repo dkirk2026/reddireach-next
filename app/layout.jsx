@@ -1,4 +1,5 @@
-import './globals.css';
+// Since the switch to the new design (30 Dec 2026), the pages visitors read are Weave's own HTML (public/weave and
+// app/blog). This layout now wraps only the Studio and the not-found page, so it loads no site styles or fonts of its own.
 import Analytics from '@/components/Analytics';
 import { SITE, OG_IMAGE, OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT } from '@/lib/seo';
 
@@ -44,12 +45,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap"
-          rel="stylesheet"
-        />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
       </head>
       <body>

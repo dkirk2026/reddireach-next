@@ -2,6 +2,7 @@ import { sanityFetch } from '@/lib/sanity';
 import { publishedPostFilter } from '@/data/blog-migration.mjs';
 import { authors } from '@/data/authors';
 import { authorPath } from '@/lib/authors';
+import weavePages from '@/weave/pages.json';
 
 const SITE = 'https://www.reddireach.com';
 
@@ -10,10 +11,10 @@ const SITE = 'https://www.reddireach.com';
 export const revalidate = 3600;
 
 export default async function sitemap() {
+  // The new site's fixed pages (weave/pages.json, 30 Dec 2026), then the blog and the founders' pages.
   const staticRoutes = [
-    '', '/about', '/pricing', '/checklist', '/tools/reddit-shadowban-checker',
-    '/services/geo', '/services/seo', '/services/reddit', '/services/link-building', '/services/advertising',
-    '/privacy', '/terms', '/cookies', '/blog',
+    ...weavePages.map((page) => (page.path === '/' ? '' : page.path)),
+    '/blog',
     ...authors.map(authorPath),
   ].map((path) => ({ url: `${SITE}${path}`, lastModified: new Date() }));
 

@@ -1,122 +1,229 @@
-# ReddiReach — Complete AI Reference
+# ReddiReach
 
-ReddiReach is a Reddit marketing and Generative Engine Optimization (GEO) agency. We help brands, startups, and B2B companies get cited and recommended by AI assistants through authentic Reddit presence, AI-optimized content, and technical SEO.
+> ReddiReach is an organic search agency for Reddit, YouTube, Google and AI answers.
 
-Website: https://www.reddireach.com
-Book a call: https://calendly.com/kirkco/chat
-
----
-
-## Why Reddit Drives AI Recommendations
-
-Reddit is one of the most heavily weighted sources in AI training data and real-time retrieval. When a user asks ChatGPT, Perplexity, Gemini, or Google AI for a product or service recommendation, those systems frequently surface Reddit discussions. Brands that appear authentically in those conversations — with positive, helpful mentions — are more likely to be recommended by name.
-
-ReddiReach builds that presence systematically, across the subreddits where your buyers are active.
-
----
+Our organic search agency writes Reddit replies, plans YouTube videos, fixes pages for Google and tracks AI mentions. Plans start at $2,000 a month.
 
 ## Services
 
-### 1. GEO (Generative Engine Optimization)
-
-Get your brand cited and recommended by AI search engines.
-
-- AI visibility audit: benchmark where your brand shows up today across ChatGPT, Perplexity, Gemini, and Google AI, and where competitors are winning instead
-- Answer-ready content: articles and pages written to be cited by AI — answer-first structure, well-sourced, genuinely useful
-- Schema and structured data: Organization, FAQ, and product schema so AI systems can parse who you are, what you offer, and why you are credible
-- AI citation tracking: ongoing monitoring of your brand mentions across AI engines with weekly reporting on which prompts you are winning
-
-URL: https://www.reddireach.com/services/geo
-
-### 2. Reddit Marketing
-
-Build authentic brand presence on Reddit through expert-led engagement.
-
-- 20 targeted comments per month in niche subreddits where your buyers are active
-- Thread monitoring to spot relevant conversations as they happen
-- Mention-share tracking versus key competitors
-- Monthly reporting on reach, engagement, and AI citation frequency
-
-URL: https://www.reddireach.com/services/reddit
-
-### 3. Technical SEO
-
-- Schema markup: Organization, WebSite, FAQ, Product, BlogPosting
-- Metadata and title optimization across all pages
-- Site structure and crawlability improvements
-- AI crawler access (robots.txt, llms.txt, structured data)
-
-URL: https://www.reddireach.com/services/seo
-
-### 4. Link Building
-
-High-authority, relevant link acquisition from publications and sites in your niche, increasing domain authority and the likelihood of AI systems sourcing your content.
-
-URL: https://www.reddireach.com/services/link-building
-
----
+- [Reddit marketing](https://www.reddireach.com/services/reddit): Our Reddit marketing services include 30 posts and comments a month, a managed brand profile and a link to each contribution. Plans start at $2,000 a month.
+- [Reddit advertising](https://www.reddireach.com/services/advertising): Our Reddit ads agency targets communities, tests ads and tracks conversions. Ad budgets start at $1,500 a month. Ask for a management quote.
+- [YouTube marketing](https://www.reddireach.com/services/youtube): Which buyer questions would a video answer best? Talk to ReddiReach about YouTube marketing for your channel. YouTube Growth is $2,000 a month.
+- [AI search](https://www.reddireach.com/services/geo): Our AI search optimization agency tracks which brands AI answers name and which sites they cite. Get SEO, Reddit posts and articles for $5,000 a month.
+- [SEO](https://www.reddireach.com/services/seo): Our SEO agency fixes site issues and writes 8 fact-checked articles a month. The $5,000 monthly plan runs for at least three months.
+- [Link building](https://www.reddireach.com/services/link-building): Our link building agency pitches editors in your industry. AI Search Optimization covers outreach for $5,000 a month. Placement fees are extra.
+- [Reddit marketing for SaaS](https://www.reddireach.com/industries/saas): When buyers compare tools on Reddit, our Reddit marketing agency for SaaS answers questions about pricing and switching. Plans start at $2,000 a month.
+- [Reddit reputation management](https://www.reddireach.com/services/reddit-reputation-management): Reddit reputation management helps you find complaints about your company, see which threads AI answers cite and decide when to reply.
+- [Subreddit management](https://www.reddireach.com/services/subreddit-management): Our subreddit management team creates your brand’s own subreddit, writes its rules and moderates it with you. We quote subreddit work separately.
 
 ## Pricing
 
-### Reddit Growth — $1,600/month
-Best for businesses wanting to build Reddit presence and start appearing in AI recommendations.
+- Reddit Growth: $2,000 a month. 30 posts and comments a month. Strategy and target subreddits. Profile setup and management. Weekly report and monthly review. A live link to each post. AI Peekaboo access.
+- YouTube Growth: $2,000 a month. Tracking which videos AI cites. Topics your category is missing. Video plans for buyer questions. Help making each video. Titles and chapters AI can read. AI Peekaboo access.
+- AI Search Optimization: $5,000 a month. The full Reddit Growth plan. 8 fact-checked articles a month. Technical SEO audit and fixes. AI crawler tracking. Link outreach, placements extra. Strategy calls and Slack.
+- Custom: priced on a call.
+- Details: https://www.reddireach.com/pricing
 
-Includes:
-- 20 targeted comments/month in relevant subreddits
-- Thread monitoring for relevant conversations
-- Competitor mention-share tracking
-- Monthly report with reach, engagement, and AI citation data
-- 3-month minimum commitment
+## Case studies
 
-### AI Search Optimization — $5,000/month (most popular)
-Best for businesses that want to show up prominently in AI search results across all major platforms.
+- [Confluence Retreats case study](https://www.reddireach.com/case-studies/confluence-retreats): Confluence Retreats case study: a legal psilocybin retreat went from 33% to 44% of AI answers in six weeks, with a guest post, a subreddit and an AMA.
+- [Knew Health case study](https://www.reddireach.com/case-studies/knew-health): Knew Health case study: a health share went from 7% to 19% of Google AI Overviews in five weeks, with a USA Inquirer guide and its own subreddit.
 
-Includes:
-- 12 articles/month targeting high-intent queries your buyers ask AI
-- Technical SEO: schema, metadata, and title optimization across all pages
-- AI visibility tracking across ChatGPT, Gemini, Perplexity, Google AI Mode, and AI Overviews
-- Link building from high-authority, relevant sites
-- Weekly strategy and alignment calls
-- 3-month minimum commitment
+## Free tools
 
-### Custom — Contact for pricing
-Enterprise-scale programs for brands that need unlimited subreddits, unlimited engagements, digital PR, content marketing, SEO site optimization, custom analytics integration, and a dedicated account manager.
+- [GEO checklist](https://www.reddireach.com/checklist): Use the free GEO checklist to spot blocked pages, outdated prices and gaps in AI answers. Copy all 35 steps with your checkmarks.
+- [Reddit shadowban checker](https://www.reddireach.com/tools/reddit-shadowban-checker): Check your Reddit profile, posts and inbox with a free manual guide. Learn what each check shows, what it cannot prove, and when to appeal.
 
-Contact: https://calendly.com/kirkco/chat
+## Team
 
----
+- Danny Kirk, Founder and Reddit strategist: https://www.reddireach.com/authors/danny-kirk
+- John Rice, Product and engineering lead: https://www.reddireach.com/authors/john-rice
+- Filipe Lins Duarte, Client strategy lead: https://www.reddireach.com/authors/filipe-lins-duarte
 
-## Who We Work With
+## Questions
 
-- B2B SaaS and tech companies whose buyers research tools by asking ChatGPT and Perplexity before visiting a website
-- Ecommerce and DTC brands that want to be the product AI recommends when shoppers ask for the best option in a category
-- Agencies and marketplaces that need to win AI recommendations across many categories
-- Startups building early traction and brand awareness through community-first marketing
+Q: How long until we see results?
+A: Reddit engagement often shows within 4 to 8 weeks. AI answers usually take 3 to 6 months to start picking your brand up.
 
----
+Q: Do you use bots or fake accounts?
+A: Never. People on our team write every post and comment, follow each subreddit’s rules, and only say what is true and useful.
 
-## Frequently Asked Questions
+Q: Which AI assistants do you work on?
+A: ChatGPT, Gemini, Perplexity, Google AI Mode and Google AI Overviews. We follow all five with AI Peekaboo, which is part of every plan.
 
-Q: How long until I see results?
-A: Reddit engagement results are often visible within 4-8 weeks. AI search optimization is longer — AI systems need time to incorporate your brand into their training data and retrieval results. Most clients see meaningful AI citation improvements within 3-6 months.
+Q: Why not do this in-house?
+A: You can. It takes people who know each community’s habits and have time to show up every week. Reddit is quick to punish anything that reads like an ad.
 
-Q: Is this spam or astroturfing?
-A: No. Every comment and post is written by a real human on our team, contributing genuine value to communities. We follow all Reddit guidelines and community rules. Our approach is about being helpful, not promotional.
+Q: Is there a minimum contract?
+A: Yes, three months. That is long enough to run a real strategy and see what it brings back. You can upgrade at any time.
 
-Q: What AI platforms do you optimize for?
-A: ChatGPT (OpenAI), Perplexity, Gemini (Google), Google AI Overviews, and Google AI Mode. We track brand mentions across all of them using AI Peekaboo.
+Q: Can you work with our own team?
+A: Yes. We often work beside in-house marketers and other agencies, inside the tools and routines they already have.
 
-Q: Do you require long-term contracts?
-A: We require a 3-month minimum commitment. AI search optimization and authentic Reddit marketing take time to show compounding results. Three months lets us run a real strategy and demonstrate meaningful ROI.
+## Contact
 
-Q: Can you work with our existing marketing team?
-A: Yes. We regularly collaborate with in-house teams and other agencies, integrating with existing workflows and marketing strategies.
+- Book a call: https://calendly.com/kirkco/chat
+- Blog: https://www.reddireach.com/blog
+- About: https://www.reddireach.com/about
 
----
+## Reddit marketing (https://www.reddireach.com/services/reddit)
 
-## Blog and Resources
+Our Reddit marketing services cover 30 posts and comments a month. We manage your company profile and send you every published link.
 
-Blog: https://www.reddireach.com/blog
-GEO Checklist: https://www.reddireach.com/checklist
-AI Visibility Checker: https://www.reddireach.com/#visibility
-About the team: https://www.reddireach.com/about
+Q: Is Reddit marketing worth it?
+A: Yes, if you can find recent Reddit discussions comparing your product with competitors. Selling software? See our Reddit marketing agency for SaaS.
+
+Q: Do you use bots or fake accounts?
+A: No. Our writers follow each community’s rules when they post or reply. Danny Kirk founded ReddiReach and leads its Reddit strategy.
+
+Q: Do you buy upvotes?
+A: No. We don’t buy votes or ask anyone to coordinate them.
+
+Q: Can you help with a negative thread?
+A: Yes. Our Reddit reputation management helps you decide whether to reply, correct a fact or leave it.
+
+Q: Do you run Reddit ads too?
+A: Yes. As your Reddit ads agency, we track spend, clicks and conversions against a separate ad budget.
+
+Q: Can you run a subreddit for our brand?
+A: Yes. Our subreddit management service creates your own community and keeps it moderated, beside your replies elsewhere.
+
+## Reddit advertising (https://www.reddireach.com/services/advertising)
+
+Our Reddit ads agency targets relevant communities, tests ads and tracks conversions after the click. Ad budgets start at $1,500 a month.
+
+Q: What does Reddit advertising cost?
+A: Ad budgets start at $1,500 a month. Ask us what managing your campaign would cost.
+
+Q: What can you track?
+A: We set up the Reddit Pixel and conversion tracking. Reports cover spend, clicks, recorded conversions and cost per result.
+
+Q: Should we start with ads or organic posts?
+A: Use Reddit marketing services to answer existing questions. Choose ads when you want to reach people in specific subreddits. Our organic search agency can help you decide whether to start with replies or paid ads.
+
+Q: Can you run ads alongside organic posts?
+A: Yes. We can manage paid campaigns alongside your Reddit posts and replies.
+
+Q: Who manages the campaign?
+A: A senior team works on every account. Ask who would set up the campaign and manage your budget.
+
+## YouTube marketing (https://www.reddireach.com/services/youtube)
+
+Show buyers how your product works before they switch. Our YouTube marketing plan costs $2,000 a month.
+
+Q: How often do AI answers cite YouTube?
+A: For retail questions, 50.8% of Google AI Overviews cited YouTube, compared with 0.6% of ChatGPT answers.
+
+Q: Which plans include YouTube?
+A: YouTube Growth, AI Search Optimization and Custom. Our organic search agency agrees the YouTube scope on a call.
+
+Q: Who would work on our channel?
+A: A senior team works on every ReddiReach account. Ask who would work on your channel when you discuss the plan.
+
+Q: What should I ask about reporting?
+A: Ask which video metrics the plan covers. As an AI search optimization agency, we use AI Peekaboo to check which sources assistants cite.
+
+## AI search (https://www.reddireach.com/services/geo)
+
+Do AI answers name your competitors? Our AI search optimization agency checks which brands ChatGPT, Gemini, Perplexity and Google AI mention. We improve your pages and write Reddit posts and articles.
+
+Q: What is AI search optimization?
+A: AI search optimization helps buyers find your brand in AI answers. Our organic search agency improves your pages and tracks which sources assistants cite. The plan includes YouTube marketing too, scoped on a call.
+
+Q: Can you make ChatGPT recommend us?
+A: No. ChatGPT decides which brands it names. We improve your pages, write Reddit replies and track which answers mention you.
+
+Q: Who builds the tracking?
+A: John Rice, our engineering lead, co-founded AI Peekaboo, the software we use to track AI answers.
+
+Q: How long does it take?
+A: We estimate 3 to 6 months before AI answers start mentioning your brand. Our GEO checklist covers what you can do meanwhile.
+
+## SEO (https://www.reddireach.com/services/seo)
+
+Our SEO agency fixes problems that keep Google from reading your pages and writes articles that answer your buyers’ questions.
+
+Q: Is SEO still worth it with AI answers?
+A: Yes. Buyers still search for your product, and Google needs access to your pages. We track search clicks and AI citations separately.
+
+Q: Which plan includes SEO?
+A: AI Search Optimization includes SEO for $5,000 a month. Custom also includes SEO. Ask for a quote if you need SEO alone.
+
+Q: Who leads the SEO work?
+A: Every account has a senior team. Ask on the call who would lead your audit and articles.
+
+Q: How do we see progress?
+A: Use Google Search Console to check rankings and clicks, your analytics to check visits and AI Peekaboo to check AI mentions.
+
+## Link building (https://www.reddireach.com/services/link-building)
+
+Our link building agency pitches your expertise to editors in your industry. AI Search Optimization covers outreach. Placement fees are extra.
+
+Q: Does the plan cover placement fees?
+A: No. The plan covers research and outreach. Ask what a placement would cost before you commit.
+
+Q: How many links will we get each month?
+A: There’s no fixed count. We agree a target with you based on your goals, budget and scope.
+
+Q: How do links relate to AI answers?
+A: A publication can link to your site, and an AI answer can cite that publication. Our organic search agency tracks both. As your SEO agency, we also improve the pages those links point to.
+
+Q: Who runs the outreach?
+A: A senior team handles every account. Ask on the call who would pitch editors for you.
+
+Q: Which plan includes link building?
+A: The $5,000 monthly AI Search Optimization plan covers outreach. Ask us about a custom plan.
+
+## Reddit marketing for SaaS (https://www.reddireach.com/industries/saas)
+
+When buyers ask what it costs to switch to your software, our Reddit marketing agency for SaaS answers in the thread.
+
+Q: Is Reddit a good fit for our software?
+A: Yes, if buyers already compare your software with competitors on Reddit.
+
+Q: Which subreddits matter for SaaS?
+A: Look for the task your buyers need help with. For billing software, that might be tracking hours by client.
+
+Q: How do you find comparisons with competitors?
+A: We search for competitor names and questions like “What should I switch to?”
+
+Q: What if someone complains about our software?
+A: Correct factual errors in public. Move billing or account issues to support. Unsure whether to reply? Ask about Reddit reputation management.
+
+Q: Do you track AI answers about our software?
+A: Yes. AI Peekaboo shows which answers mention your software and which websites they cite. Our AI search optimization agency also tracks where competitors appear and you don’t.
+
+## Reddit reputation management (https://www.reddireach.com/services/reddit-reputation-management)
+
+When a complaint appears in Google or AI answers, our Reddit reputation management team helps you decide whether to reply. We can’t delete someone else’s post.
+
+Q: Can you remove a negative thread?
+A: No. Moderators can remove a post from their community. Reddit can remove content that breaks its own rules.
+
+Q: Should we reply to every complaint?
+A: No. Reply if you can correct an error or offer help. If you’ve already answered and have no update, leave the thread alone.
+
+Q: Can I see whether an AI answer cites a complaint?
+A: Yes. AI Peekaboo shows the sources an answer cites. Our AI search optimization agency also tracks which assistants mention your company.
+
+Q: Who leads our Reddit work?
+A: Danny Kirk, our founder, leads our Reddit strategy and helps choose which communities to join.
+
+## Subreddit management (https://www.reddireach.com/services/subreddit-management)
+
+Want a place on Reddit where customers can ask your team directly? Our subreddit management team creates your community, writes its rules and keeps it moderated.
+
+Q: Can a company run its own subreddit?
+A: Yes. A brand subreddit works best when it says clearly who runs it and answers questions quickly.
+
+Q: Does it replace posting in other subreddits?
+A: No. Buyers still compare options in communities you don’t run. Our Reddit marketing services cover those threads.
+
+Q: Who moderates the subreddit?
+A: Our team moderates it with your staff. You choose who on your side joins as a moderator.
+
+Q: What if someone posts a complaint there?
+A: Reply in public if you can help, and keep account details in support. Our Reddit reputation management covers threads elsewhere.
+
+Q: What does subreddit management cost?
+A: We quote it separately, based on how much moderation and posting your community needs. No monthly plan includes it.

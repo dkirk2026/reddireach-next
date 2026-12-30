@@ -5,6 +5,22 @@ You are helping the owner of **reddireach.com** put this repo live. It is a
 the current site on Vercel**. Read `README.md` for full detail; this is the short
 version.
 
+## The new design (Weave), since 30 Dec 2026
+The pages visitors read are no longer React pages. They are built in the **reddireach-looks** folder (the "Weave"
+design, with its own tests) and copied here by `node tools/export-live.mjs <this repo>` run from that folder:
+- `public/weave/pages/*.html`: home, the services, pricing, about, the case studies, the GEO checklist, the legal
+  pages and the shadowban checker, each served at the address it replaces (`weave/pages.json`,
+  `data/weave-pages.mjs`, rewrites in `next.config.mjs`). The files' own URLs carry `X-Robots-Tag: noindex`.
+- `public/weave/**`: their styles, scripts, fonts and pictures. `public/og/*.png`: each page's social image.
+- `public/llms.txt`, `public/llms-full.txt`: written from the same pages.
+- `weave/lib`, `weave/looks`: Weave's own code, which draws `/blog`, `/blog/<slug>` and `/authors/<slug>` from
+  Sanity in `app/blog` and `app/authors` (route handlers, `lib/weave-blog.js`), and the not-found page.
+  Publishing in the Studio works as before: 60-second cache, instant refresh through `/api/revalidate`.
+
+Never hand-edit those copied files: change the page in reddireach-looks, run its tests and the export, then
+commit the copied files. Sanity, the Studio, `/api/*` and `data/redirects.mjs` are unchanged. The old page
+components in `components/` are no longer used by any route.
+
 ## Goal
 Deploy this repo to Vercel and serve it at `reddireach.com`, replacing the current
 deployment. Keep the existing Sanity blog working (this site reads from it), and
