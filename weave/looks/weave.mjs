@@ -8,7 +8,7 @@ import {LINKS} from '../lib/facts.mjs'
 import {schemaFor} from '../lib/schema.mjs'
 import {ogImage} from '../lib/routes.mjs'
 
-const HOW = {title: 'How it works', ground: 'sand', stages: HOW_HOME.map(([name, text], i) => [name, text, HOME_STAGES[i], HOME_GROUNDS[i]])}
+const HOW = {title: 'How we work', ground: 'sand', stages: HOW_HOME.map(([name, text], i) => [name, text, HOME_STAGES[i], HOME_GROUNDS[i]])}
 const FAQS = [
   ['What does an organic search agency do?', 'An organic search agency helps buyers find you through Reddit discussions, YouTube videos, Google results and AI answers. You don’t pay for each organic click.'],
   ['Do you use bots or fake accounts?', 'No. People on our team write every post and comment, follow each community’s rules and never buy votes.'],
@@ -33,11 +33,11 @@ ${clients('')}
 ${shift()}
 ${method(HOW)}
 ${ask(/* round 3 A line edits 9 and 10 */ 'Bring a buyer question. We’ll look at which sources AI cites.')}
-${assistantStrips('How often AI answers cite Reddit and YouTube', undefined, /* substance pass: the second sentence restated the heading and the industry picker */ 'Of 113,802 AI answers, 17.3% cited Reddit and 11.4% cited YouTube, the two most cited sites in the study.')}
 ${places(PLACE_ORDER, PLACES_HOME)}
 ${kit()}
 ${cards(DIFFERENT_HOME, 'different')}
 ${pricing('', 'What you get with each plan', /* positioning round 5 A S1: the choice between the plans; link building is linked from the services section (26 Dec 2026); four plans and YouTube's price since 29 Dec 2026 */ 'Reddit Growth and YouTube Growth cost $2,000 a month each. AI Search Optimization, at $5,000 a month, adds articles, technical SEO and AI tracking. If you need a link building agency, the higher plan covers outreach. Placement fees are extra. Custom is priced on a call.')}
+${assistantStrips('How often AI answers cite Reddit and YouTube', undefined, /* substance pass: the second sentence restated the heading and the industry picker */ 'Of 113,802 AI answers, 17.3% cited Reddit and 11.4% cited YouTube, the two most cited sites in the study.')}
 ${faq('Questions before you book', FAQS)}`,
   finale: finale('Let’s make sure AI has heard of you', 'Tell us what your buyers ask. We’ll show you where your brand shows up today.')
 }

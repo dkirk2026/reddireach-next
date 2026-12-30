@@ -14,13 +14,13 @@ export const SERVICES = [
   {
     id: 'reddit', file: 'weave-reddit', name: 'Reddit marketing', mark: logo('reddit.svg', 22), hue: '#d93900', tone: 'reddit',
     title: 'Reddit Marketing Services From $2,000 a Month',
-    meta: 'Our Reddit marketing services include 30 posts and comments a month, a managed brand profile and a link to each contribution. Plans start at $2,000 a month.',
+    meta: /* Filipe, 30 Dec 2026: no number of posts and comments, and no split between kinds (test/review-30dec.test.mjs) */ 'Our Reddit marketing services include monthly posts and comments in relevant subreddits, a managed brand profile and a link to each contribution.',
     head: 'Reddit marketing services for the threads buyers trust',
-    lead: 'Our Reddit marketing services cover 30 posts and comments a month. We manage your company profile and send you every published link.',
+    lead: 'Our Reddit marketing services cover posts and comments every month in the subreddits your buyers read. We manage your company profile and send you every published link.',
     evidence: ['500+ companies served since 2018'],
     helps: [
       ['target', 'Find the threads', 'Questions about pricing, alternatives and switching tools.'],
-      ['write', 'Post and comment', '2 discussions, 8 comments and 20 brand-profile replies each month.'],
+      ['write', 'Post and comment', 'Posts, comments and replies in relevant subreddits.'],
       ['user', 'Run your profile', 'We set up your company’s Reddit profile and manage it.'],
       ['list', 'Keep every link', 'A live link to each post and comment we publish.']
     ],
@@ -28,12 +28,11 @@ export const SERVICES = [
       ['Talk about your buyers', 'We ask who your buyers are and what they post on Reddit before choosing a tool.', CALL_STAGES.reddit],
       ['Pick the subreddits', 'We choose the communities where buyers compare options and learn the rules of each one.', PLAN_STAGES.reddit],
       ['Set up your profile', 'We set up your company’s Reddit profile and manage it, so your name sits beside each reply.', REDDIT_STAGES.profile],
-      ['Write posts and comments', 'Each month our writers post 2 discussions, 8 comments and 20 replies from your brand profile.', () => draftWin()],
+      ['Write posts and comments', 'Each month our writers post discussions, comments and replies in the subreddits you target.', () => draftWin()],
       ['Report and review', 'Each week you get a live link to each post, and each month we review what worked.', REDDIT_STAGES.report]
     ]},
     life: /* round 3 A should-fix 3: where it can appear, not a promise that it will */ 'Where a Reddit reply can appear',
-    month: true,
-    figures: {title: 'Why Reddit, and what you get each month', index: true, list: [INDEX_REDDIT, ['30', 'posts and comments a month, written by people on our team'], ['Weekly', /* OQ42: the review's format is open (round 3 A must-fix 2) */ 'reports on your Reddit activity and a monthly review of progress']]},
+    figures: {title: 'Why Reddit, and what you get each month', index: true, list: [INDEX_REDDIT, ['Every', 'post and comment written by people on our team, with no bots'], ['Weekly', /* OQ42: the review's format is open (round 3 A must-fix 2) */ 'reports on your Reddit activity and a monthly review of progress']]},
     pricing: ['What Reddit marketing costs each month', 'Reddit Growth costs $2,000 a month, with a three-month minimum.'],
     faq: 'Questions teams ask about Reddit marketing',
     faqs: [
@@ -132,7 +131,7 @@ export const SERVICES = [
     lead: 'Do AI answers name your competitors? Our AI search optimization agency checks which brands ChatGPT, Gemini, Perplexity and Google AI mention. We improve your pages and write Reddit posts and articles.',
     evidence: ['500+ companies served since 2018'],
     helps: [
-      ['reddit', 'Reddit threads', '30 posts and comments a month in relevant communities.'],
+      ['reddit', 'Reddit threads', 'Posts and comments every month in relevant communities.'],
       ['doc', 'Fact-checked articles', '8 articles a month, written in your voice for your buyers.'],
       ['gear', 'Technical fixes', 'We check your site for technical issues and track AI crawlers.'],
       ['chatgpt', 'Answer tracking', 'AI visibility reports for ChatGPT, Gemini, Perplexity and Google AI.']
@@ -259,11 +258,11 @@ export const PRICING = {
   compareTitle: 'What each plan includes',
   compareLead: 'Reddit Growth and YouTube Growth are $2,000 a month each. AI Search Optimization, at $5,000, is the full Reddit Growth plan plus SEO, articles, link outreach and AI crawler tracking.',
   compare: [
-    ['Reddit', [logo('reddit.svg', 20)], [['30 posts and comments a month', [true, false, true]], ['Strategy and target subreddits', [true, false, true]], ['Profile setup and management', [true, false, true]], ['Weekly report and monthly review', [true, false, true]], ['A live link to each post', [true, false, true]]]],
+    ['Reddit', [logo('reddit.svg', 20)], [['Monthly posts and comments in relevant subreddits', [true, false, true]], ['Strategy and target subreddits', [true, false, true]], ['Profile setup and management', [true, false, true]], ['Weekly report and monthly review', [true, false, true]], ['A live link to each post', [true, false, true]]]],
     ['YouTube', [logo('youtube.svg', 20)], [['Topics your category is missing', [false, true, 'On a call']], ['Video plans for buyer questions', [false, true, 'On a call']], ['Help making each video', [false, true, 'On a call']], ['Titles and chapters AI can read', [false, true, 'On a call']], ['Tracking which videos AI cites', [false, true, 'On a call']]]],
     ['SEO and content', [logo('google.svg', 20)], [['Monthly content plan with target keywords', [false, false, true]], ['8 fact-checked articles a month', [false, false, true]], ['Technical SEO audit and fixes', [false, false, true]], ['Link outreach, placement fees extra', [false, false, true]], [/* the live plan's "Messaging and positioning consulting" */ 'Messaging and positioning advice', [false, false, true]]]],
     ['AI answers', [logo('chatgpt.svg', 20)], [['AI&nbsp;Peekaboo access', [true, true, true]], ['AI crawler tracking', [false, false, true]]]],
-    ['Working with us', [logo('slack.svg', 20)], [['Strategy calls and Slack access', [false, false, true]]]]
+    ['Working with us', [logo('slack.svg', 20)], [['Strategy calls and Slack access', [true, true, true]]]]
   ],
   nudge: /* the review's "Reddit ad budgets start at $1,500 a month" repeats eight words of the Ads lead */ `Reddit ads have their own budget, from $1,500 a month. Ask our <a href="${LINKS.ads}" class="named"><span class="named-start"><img class="logo" src="../assets/logos/reddit.svg" alt="" width="16" height="16">Reddit</span> ads agency</a> for a separate management quote.`,
   faqs: [
@@ -279,9 +278,9 @@ export const PRICING = {
 }
 
 export const TEAM = [
-  {name: 'Danny Kirk', page: 'danny-kirk', role: 'Founder and Reddit strategist', photo: 'danny-kirk.jpeg', linkedin: 'https://www.linkedin.com/in/danielpkirk/', bio: 'Danny chooses which Reddit communities to focus on and when your company should reply.'},
-  {name: 'John Rice', page: 'john-rice', role: /* round 8 B must-fix 1 (live: "Product and engineering") */ 'Product and engineering lead', photo: 'john.jpeg', linkedin: 'https://www.linkedin.com/in/johnwilliamrice/', bio: /* round 10: the review's 'which tracks brand mentions and' repeated the Reddit page's team card for 8 words */ 'John co-founded AI&nbsp;Peekaboo, which tracks where AI answers mention your business and what they cite.'},
-  {name: 'Filipe Lins Duarte', page: 'filipe-lins-duarte', role: /* round 8 B must-fix 1 (live: "Go-to-market strategy and client relationships") */ 'Client strategy lead', photo: 'filipe.jpeg', linkedin: 'https://www.linkedin.com/in/filipelinsduarte', bio: /* round 4 B line edit, reworded: his story's first sentence is the review's (eight-word overlap) */ /* his page says "Filipe sold software at Uber for Business and Meister": eight-word overlap with the review's wording */ 'Filipe leads client relationships, drawing on sales roles at Uber for Business and Meister.'}
+  {name: 'Danny Kirk', page: 'danny-kirk', role: 'Founder and Reddit strategist', photo: 'danny-kirk.jpeg', linkedin: 'https://www.linkedin.com/in/danielpkirk/', bio: /* Filipe, 30 Dec 2026: "make sure that our captions and descriptions look good and solid"; the three run alike in the hero (measured) */ 'Danny founded ReddiReach. He picks the Reddit communities to join and when your company should reply.'},
+  {name: 'John Rice', page: 'john-rice', role: /* Filipe, 30 Dec 2026: partners at ReddiReach (live: "Product and engineering") */ 'Partner, product and engineering', photo: 'john.jpeg', linkedin: 'https://www.linkedin.com/in/johnwilliamrice/', bio: /* round 10: the review's 'which tracks brand mentions and' repeated the Reddit page's team card for 8 words */ 'John co-founded AI&nbsp;Peekaboo and builds the tools that show which AI answers mention your business.'},
+  {name: 'Filipe Lins Duarte', page: 'filipe-lins-duarte', role: /* Filipe, 30 Dec 2026: partners at ReddiReach (live: "Go-to-market strategy and client relationships") */ 'Partner, client strategy', photo: 'filipe.jpeg', linkedin: 'https://www.linkedin.com/in/filipelinsduarte', bio: /* round 4 B line edit, reworded: his story's first sentence is the review's (eight-word overlap) */ /* his page says "Filipe sold software at Uber for Business and Meister": eight-word overlap with the review's wording */ 'Filipe leads client strategy and relationships, drawing on sales roles at Uber for Business and Meister.'}
 ]
 
 export const ABOUT = {

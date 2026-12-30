@@ -67,7 +67,8 @@
 
 .fly>div .item{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr);gap:13px;align-items:center;margin:0;padding:10px 12px;border-radius:7px}
 
-.fly>div .item:has(a:hover),.fly>div .item:focus-within{background:var(--wash)}
+.fly>div .item a::after{content:'';position:absolute;inset:0;border-radius:inherit}
+.fly>div .item:hover,.fly>div .item:focus-within{background:var(--wash)}
 .fly>div .item span{display:block}.fly>div .item a{display:inline;padding:0;color:inherit}
 .fly>div .item a:focus-visible{outline:none}.fly>div .item:has(a:focus-visible){outline:2px solid var(--ink);outline-offset:1px}
 

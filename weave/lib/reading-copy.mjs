@@ -118,16 +118,16 @@ export const AUTHOR_PAGE = {
     }
   },
   'john-rice': {
-    /* round 8 B must-fix 1 */ eyebrow: 'Product and engineering lead', title: 'John Rice, ReddiReach Product and Engineering Lead',
-    meta: 'John Rice leads engineering at ReddiReach and co-founded AI Peekaboo. Check which products AI assistants recommend and which sources they cite.',
+    eyebrow: 'Partner, product and engineering', title: 'John Rice, ReddiReach Partner for Product and Engineering',
+    meta: 'John Rice is a partner at ReddiReach and co-founded AI Peekaboo. Check which products AI assistants recommend and which sources they cite.',
     service: `Our <a href="weave-ai-search.html">AI search optimization agency</a> tracks how AI answers the questions your buyers ask.`,
     nudge: 'Bring a ChatGPT recommendation that mentions a competitor and leaves your product out.', helps: 'Which products does AI recommend to your buyers?', heard: '', featured: 'John’s interviews, writing and projects', articles: '',
     finale: [/* ends on three words at every width (measured) */ 'Who does AI recommend instead of you?', 'Bring an AI answer that recommends a competitor so we can review its sources.'],
     ask: ['Did two AI assistants recommend different products?', 'Bring both answers and the pages they cite.']
   },
   'filipe-lins-duarte': {
-    /* round 8 B must-fix 1 */ eyebrow: 'Client strategy lead', title: 'Filipe Lins Duarte, ReddiReach Client Strategy Lead',
-    meta: 'Filipe Lins Duarte leads client strategy at ReddiReach. Use questions from sales calls to check how ChatGPT compares your product with competitors.',
+    eyebrow: 'Partner, client strategy', title: 'Filipe Lins Duarte, ReddiReach Partner for Client Strategy',
+    meta: 'Filipe Lins Duarte is a partner at ReddiReach and leads client strategy. Use questions from sales calls to check how ChatGPT compares your product.',
     service: /* round 3 B should-fix 8; Pricing's keyword since 29 Dec 2026 */ `Compare our <a href="weave-pricing.html">organic search pricing</a> to see which plan includes SEO and AI crawler tracking.`,
     nudge: 'Bring a product question you hear on sales calls.', helps: 'Check what ChatGPT tells your buyers', heard: 'Filipe on sales and AI search', featured: 'Filipe’s writing, awards and press', articles: '',
     finale: /* round 3 B should-fix 9: follows the page's ChatGPT steps */ ['What does ChatGPT say about switching to your product?', 'Ask ChatGPT what it takes to switch to your product. We can compare its answer with your prices and what customers need to do.'],
@@ -331,11 +331,11 @@ export const AUTHORS = [
   {
     "slug": "john-rice",
     "name": "John Rice",
-    "role": "Product and engineering lead",
+    "role": "Partner, product and engineering",
     "otherRole": "Co-founder and CTO of AI Peekaboo",
     "photo": "john.jpeg",
     "storyTitle": "How John went from web development to AI search",
-    "summary": "John Rice leads engineering at ReddiReach. He co-founded AI&nbsp;Peekaboo to track how AI answers describe your business and which sources they cite.",
+    "summary": "John Rice is a partner at ReddiReach and leads its engineering. He co-founded AI&nbsp;Peekaboo to track how AI answers describe your business and which sources they cite.",
     "highlights": [
       {
         "big": "2014",
@@ -367,7 +367,7 @@ export const AUTHORS = [
       },
       {
         "org": "ReddiReach",
-        "role": "Product and engineering lead",
+        "role": "Partner, product and engineering",
         "period": "Today",
         "logo": "reddireach.com.png"
       },
@@ -482,11 +482,11 @@ export const AUTHORS = [
   {
     "slug": "filipe-lins-duarte",
     "name": "Filipe Lins Duarte",
-    "role": "Client strategy lead",
+    "role": "Partner, client strategy",
     "otherRole": "Co-founder and CEO of AI Peekaboo",
     "photo": "filipe.jpeg",
     "storyTitle": "How Filipe moved from sales to AI search",
-    "summary": "Filipe Lins Duarte leads client strategy at ReddiReach and is CEO of AI&nbsp;Peekaboo. He helps you check what ChatGPT tells buyers about your product.",
+    "summary": "Filipe Lins Duarte is a partner at ReddiReach, where he leads client strategy, and CEO of AI&nbsp;Peekaboo. He helps you check what ChatGPT tells buyers about your product.",
     "highlights": [
       {
         "big": "2025",
@@ -517,7 +517,7 @@ export const AUTHORS = [
       },
       {
         "org": "ReddiReach",
-        "role": "Client strategy lead",
+        "role": "Partner, client strategy",
         "period": "Today",
         "logo": "reddireach.com.png"
       },

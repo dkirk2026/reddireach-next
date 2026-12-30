@@ -85,13 +85,13 @@ const [growth, search, custom] = PLANS
 export const WEAVE_LADDER = [
   {id: 'reddit', name: growth.name, on: ['reddit'], price: growth.price, per: growth.per, line: 'For teams with SEO covered.', cta: 'Book a call', href: 'book',
     total: '$6,000 minimum over three months',
-    has: ['30 posts and comments a month', 'Strategy and target subreddits', 'Profile setup and management', 'Weekly report and monthly review', 'A live link to each post', 'AI&nbsp;Peekaboo access']},
+    has: ['Monthly posts and comments', 'Strategy and target subreddits', 'Profile setup and management', 'Weekly report and monthly review', 'A live link to each post', 'AI&nbsp;Peekaboo access']},
   {id: 'youtube', name: 'YouTube Growth', on: ['youtube'], price: '$2,000', per: 'a month', line: 'For products that demo well.', cta: 'Book a call', href: 'book',
     total: 'Scope agreed on a call',
     has: ['Tracking which videos AI cites', 'Topics your category is missing', 'Video plans for buyer questions', 'Help making each video', 'Titles and chapters AI can read', 'AI&nbsp;Peekaboo access']},
   {id: 'search', name: search.name, on: ['reddit', 'youtube', 'google', 'chatgpt'], price: search.price, per: search.per, line: 'For teams that want SEO too.', cta: 'Book a call', href: 'book', best: true,
     total: '$15,000 minimum over three months',
-    has: ['The full Reddit Growth plan', '8 fact-checked articles a month', 'Technical SEO audit and fixes', 'AI crawler tracking', 'Link outreach, placements extra', 'Strategy calls and Slack']},
+    has: ['The full Reddit Growth plan', '8 fact-checked articles a month', 'Technical SEO audit and fixes', 'AI crawler tracking', 'Link outreach, placements extra', /* Slack comes with every plan since 30 Dec 2026, so this card names its content plan, a row of the comparison */ 'Monthly content plan']},
   {id: 'custom', name: custom.name, on: ['reddit', 'youtube', 'google'], price: `<a href="${LINKS.book}">Book a call</a>`, per: '', line: 'For PR, analytics and more.', cta: 'Book a call', href: 'book',
     has: ['Unlimited subreddits and posts', 'Digital PR mentions', 'Content marketing and SEO', 'Priority support', 'Custom analytics integration', 'Dedicated account manager']}
 ]

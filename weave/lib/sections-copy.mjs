@@ -45,7 +45,7 @@ export const HOW_HOME = [
   ['Talk about your buyers', 'On a call, we learn who buys from you, then map the questions they ask before they choose.'],
   ['Set the strategy', 'We pick the subreddits, searches, videos and publications that matter most, and where to start.'],
   ['Fix the site', 'We audit your site, then fix what stops Google and AI crawlers from reading your pages.'],
-  ['Join Reddit threads', 'Our team writes 30 posts and comments a month as your company. No bots, no bought votes.'],
+  ['Join Reddit threads', 'Our team writes posts and comments every month as your company. No bots, no bought votes.'],
   ['Write the content', 'Each month we publish 8 fact-checked articles on the questions your buyers search for.'],
   ['Earn mentions on other sites', 'We pitch editors at the publications AI answers cite in your category. Placement fees are extra.'],
   ['Plan YouTube videos', 'We plan videos around buyer questions and help you make each one, scoped on a call.'],
@@ -56,7 +56,7 @@ export const DIFFERENT_HOME = {title: 'What makes us different', list: [
   ['On Reddit since 2018', 'We started Reddit marketing in 2018, before AI cited threads, and have served 500+ companies.'],
   ['People write every reply', 'No bots or fake accounts. People on our team write every post and reply as your company, in its voice.'],
   ['AI answers you can check', 'Every plan includes AI&nbsp;Peekaboo, so you can see which AI answers name you and which sources they cite.'],
-  ['Part of your team on Slack', 'AI Search Optimization adds a Slack channel, so you reach the people doing your work directly.']
+  ['Part of your team on Slack', /* every plan since 30 Dec 2026 (Filipe; OQ69) */ 'Every plan comes with a shared Slack channel, so you reach the people doing your work directly.']
 ]}
 
 export const WHO = {
@@ -100,11 +100,6 @@ export const FIGURES = {
   links: {title: 'What link building with us includes', list: [['Relevant', 'links only from sites in your industry with real authority'], ['Editorial', 'placements earned with useful pitches, never bought from link farms'], ['3 months', 'minimum, the time new links need to show in search']], words: true}
 }
 
-export const MONTH = {title: 'What 30 posts and comments a month look like', list: [
-  ['2', 'new threads on real buying questions, from reviews to “is it any good?”'],
-  ['8', 'community comments in the threads where buyers compare their options'],
-  ['20', 'replies from your brand profile, with support, advice and straight answers']
-]}
 
 export const APPROACH = {title: /* four plans since 29 Dec 2026 */ 'How the work runs', list: [
   ['A call first', 'We learn who buys from you, what they ask and what they compare.'],
