@@ -8,7 +8,7 @@ export const LINKS = {
   youtube: '#youtube', /* the live site has no YouTube page yet, so it leads to the place on this one */
   saas: site + '/industries/saas', reputation: site + '/services/reddit-reputation-management', /* Weave's two newer pages, not live yet */
   subreddits: site + '/services/subreddit-management',
-  confluence: site + '/case-studies/confluence-retreats', knew: site + '/case-studies/knew-health',
+  confluence: site + '/case-studies/confluence-retreats', knew: site + '/case-studies/knew-health', protoface: site + '/case-studies/protoface',
   privacy: site + '/privacy', terms: site + '/terms', cookies: site + '/cookies', shadowban: site + '/tools/reddit-shadowban-checker', linkedin: 'https://www.linkedin.com/company/105312582',
   upwork: 'https://www.upwork.com/freelancers/~01e2623f6cf939bd66', index: 'https://www.aipeekaboo.com/ai-visibility-index', custom: 'mailto:filipe@aipeekaboo.com?subject=ReddiReach%20custom%20plan'
 }

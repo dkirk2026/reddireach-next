@@ -1,0 +1,32 @@
+.workflow-chart{margin:40px 0 0;padding:0;min-width:0;border:0}
+.workflow-chart legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.workflow-chart input{position:absolute;opacity:0;width:1px;height:1px}
+.workflow-chart label{display:inline-block;padding:10px 18px;font-size:15px;line-height:1.4;cursor:pointer;border:1px solid var(--edge);background:var(--page);border-radius:var(--radius);font-weight:550}
+.workflow-chart input:checked+label{background:var(--ink);color:var(--page);border-color:var(--ink)}
+.workflow-chart input:focus-visible+label{outline:2px solid var(--ink);outline-offset:3px}
+.distribution{display:none;align-items:center;gap:6%;grid-template-columns:2fr 3fr;min-height:222px;padding:24px 0;border-bottom:1px solid var(--edge)}
+#by-cumulative:checked~.cumulative,#by-month:checked~.month{display:grid}
+.distribution h3{font-size:clamp(26px,2.3vw,34px);font-weight:var(--big);letter-spacing:-.035em;line-height:1.1}
+.distribution .lead{margin-top:16px}
+.distribution li{display:grid;grid-template-columns:8.5em 1fr 2.4em;align-items:center;gap:14px;font-size:16px;min-height:44px;position:relative}
+.distribution strong{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.meter,.meter i{height:12px;border-radius:var(--radius);display:block;background:var(--wash)}
+.meter i{background:var(--when)}
+.fraction{visibility:hidden;position:absolute;right:5%;bottom:88%;padding:8px 12px;border:1px solid var(--edge);border-radius:var(--radius);color:var(--ink);background:var(--page);font-size:14px;z-index:2;pointer-events:none}
+.distribution li:is(:hover,:focus) .fraction{visibility:visible}
+.workflow-note{font-size:16px;line-height:1.55;max-width:65ch;color:var(--soft);margin-top:22px}
+.workflow-chart+.case-sub .figures{margin-top:24px}
+@media(max-width:820px){
+  .distribution{grid-template-columns:1fr;gap:18px;align-content:start;min-height:335px}
+  .distribution ol{min-height:148px}
+  .distribution li{min-height:48px}
+  .distribution li{font-size:14px;gap:8px;grid-template-columns:7.8em 1fr 2em}
+  .workflow-chart label{padding:9px 14px}
+}
+.workflow-citations{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:7%}
+.workflow-citations ul{display:grid}
+.workflow-citations li{padding:12px 0;gap:12px}
+.workflow-citations li+li{border-top:1px solid var(--edge)}
+.workflow-citations strong{font-size:28px;font-weight:var(--big);margin-left:auto}
+.workflow-citations .logo{flex:none}
+@media(max-width:820px){.workflow-citations{grid-template-columns:1fr;gap:24px}}

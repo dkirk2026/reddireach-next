@@ -22,7 +22,7 @@ export function schemaFor(kind, page = {}) {
       {'@type': 'BreadcrumbList', itemListElement: [{'@type': 'ListItem', position: 1, name: 'Home', item: LIVE + '/'}, {'@type': 'ListItem', position: 2, name: 'Blog', item: LIVE + '/blog'}, {'@type': 'ListItem', position: 3, name: page.head, item: url}]}],
     page: () => [{'@type': 'WebPage', name: page.head, url, description: page.lead, publisher: provider}, crumbs(page.head, url)],
     tool: () => [{'@type': 'WebApplication', name: page.name, url, applicationCategory: 'BusinessApplication', isAccessibleForFree: true, offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'}, provider}, crumbs(page.name, url)],
-    case: () => [{'@type': 'Article', headline: page.head, url, description: page.meta, datePublished: page.published, author: {'@type': 'Person', name: page.author?.[0], url: LIVE + '/authors/' + page.author?.[1]}, publisher: provider, about: {'@type': 'Organization', name: page.client}}, crumbs(page.name, url)],
+    case: () => [{'@type': 'WebPage', name: page.head, url, description: page.meta, publisher: provider, about: {'@type': 'Organization', name: page.client}}, crumbs(page.name, url)],
     person: () => [{'@type': 'ProfilePage', url, mainEntity: {'@type': 'Person', name: page.name, jobTitle: page.role, worksFor: provider, sameAs: page.sameAs || []}}, crumbs(page.name, url)]
   }[kind]
   if (!items) throw new Error('No structured data for ' + kind)

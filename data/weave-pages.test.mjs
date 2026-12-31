@@ -38,3 +38,24 @@ describe('Weave pages', () => {
     }
   });
 });
+
+describe('Results landing pages', () => {
+  for (const slug of ['confluence-retreats', 'knew-health', 'protoface']) {
+    it(`serves the ${slug} landing page with indexable metadata and a working Results link`, () => {
+      const path = '/case-studies/' + slug;
+      const entry = pages.find((item) => item.path === path);
+      expect(entry).toBeDefined();
+      const html = readFileSync(new URL('../public/weave/pages/' + entry.file, import.meta.url), 'utf8');
+      const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+      expect(graph[0]['@type']).toBe('WebPage');
+      expect(graph[0].url).toBe('https://www.reddireach.com' + path);
+      expect(graph[0]).not.toHaveProperty('datePublished');
+      expect(graph[0]).not.toHaveProperty('author');
+      expect(html).not.toMatch(/case-by|name="robots" content="noindex"/);
+      expect(html).toContain('href="#results"');
+      expect(html).toContain('id="results"');
+      const home = readFileSync(new URL('../public/weave/pages/home.html', import.meta.url), 'utf8');
+      expect(home).toContain('href="' + path + '"');
+    });
+  }
+});

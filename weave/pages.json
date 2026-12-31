@@ -2,96 +2,101 @@
  {
   "path": "/",
   "file": "home.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/reddit",
   "file": "services-reddit.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/advertising",
   "file": "services-advertising.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/youtube",
   "file": "services-youtube.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/geo",
   "file": "services-geo.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/seo",
   "file": "services-seo.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/link-building",
   "file": "services-link-building.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/industries/saas",
   "file": "industries-saas.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/reddit-reputation-management",
   "file": "services-reddit-reputation-management.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/services/subreddit-management",
   "file": "services-subreddit-management.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/pricing",
   "file": "pricing.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/about",
   "file": "about.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/case-studies/confluence-retreats",
   "file": "case-studies-confluence-retreats.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/case-studies/knew-health",
   "file": "case-studies-knew-health.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
+ },
+ {
+  "path": "/case-studies/protoface",
+  "file": "case-studies-protoface.html",
+  "updated": "2026-12-31"
  },
  {
   "path": "/checklist",
   "file": "checklist.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/privacy",
   "file": "privacy.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/terms",
   "file": "terms.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/cookies",
   "file": "cookies.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  {
   "path": "/tools/reddit-shadowban-checker",
   "file": "tools-reddit-shadowban-checker.html",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  }
 ]

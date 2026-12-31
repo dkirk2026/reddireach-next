@@ -26,8 +26,9 @@ Our organic search agency writes Reddit replies, plans YouTube videos, fixes pag
 
 ## Case studies
 
-- [Confluence Retreats case study](https://www.reddireach.com/case-studies/confluence-retreats): Confluence Retreats case study: a legal psilocybin retreat went from 33% to 44% of AI answers in six weeks, with a guest post, a subreddit and an AMA.
-- [Knew Health case study](https://www.reddireach.com/case-studies/knew-health): Knew Health case study: a health share went from 7% to 19% of Google AI Overviews in five weeks, with a USA Inquirer guide and its own subreddit.
+- [Confluence Retreats case study](https://www.reddireach.com/case-studies/confluence-retreats): How Confluence Retreats grew from 33% to 44% of tracked AI answers in six weeks, then reached about 9,000 views with a Reddit AMA.
+- [Knew Health case study](https://www.reddireach.com/case-studies/knew-health): Knew Health went from 7% to 19% of tracked Google AI Overviews. See how Reddit discussions and YouTube member stories answered questions about joining.
+- [Protoface case study](https://www.reddireach.com/case-studies/protoface): How ReddiReach helped Protoface attract 975 sign-ups with pages built around specific use cases. ChatGPT referred 94% of those new users.
 
 ## Free tools
 
