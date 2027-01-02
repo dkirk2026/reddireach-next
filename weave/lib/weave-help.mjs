@@ -23,13 +23,13 @@ const SNIPS = {
 
 export const CHANNELS = [
   ['reddit', 'Join the Reddit threads where buyers compare', 'Our team writes your Reddit posts and replies.'],
-  ['youtube', 'Show buyers how your product works', /* two lines at 1280, as its siblings (measured) */ 'Bring a buyer question and a video from your channel.'],
-  ['google', 'Fix your pages for the searches buyers make', 'We fix search issues and write articles buyers can find.'],
-  ['chatgpt', 'See what AI answers say about your brand', 'We track ChatGPT, Gemini, Perplexity and Google AI answers.']
+  ['youtube', 'Show buyers how your product works', 'Plan buyer-question demos that Google and AI cite.'],
+  ['google', 'Fix your pages for the searches buyers make', 'Technical SEO and 8 fact-checked articles a month.'],
+  ['chatgpt', 'See what AI answers say about your brand', 'Track ChatGPT, Claude, Gemini, Perplexity and Google AI.']
 ]
 
-export const channels = (list = CHANNELS) => `<div class="wrap channels">${list.map(([id, title, text], i) => `<article class="channel p-${id}" style="--i:${i}"><div class="channel-pic"><p class="with">${logo(PLATFORMS[id][1], 22)}<b>${PLATFORMS[id][0]}</b></p>${SNIPS[id]()}</div><div class="channel-text"><h2 class="channel-title">${title}</h2><p>${text}</p></div></article>`).join('')}</div>`
+export const channels = (list = CHANNELS) => `<div class="wrap channels">${list.map(([id, title, text], i) => `<article class="channel p-${id}" style="--i:${i}"><div class="channel-pic"><p class="with">${logo(PLATFORMS[id][1], 22)}<b>${PLATFORMS[id][0]}</b></p>${SNIPS[id]()}</div><div class="channel-text"><p class="channel-title">${title}</p><p>${text}</p></div></article>`).join('')}</div>`
 
 const mark = what => PLATFORMS[what] ? logo(PLATFORMS[what][1], 26, PLATFORMS[what][0]) : what.startsWith('<') ? what : DRAWN[what] ? drawn(what, 24) : icon(what, 24)
 const band = (what, tone) => PLATFORMS[what] ? `p-${what}` : `p-${tone}`
-export const helps = (list, tone = 'reddit', cls = '') => `<div class="wrap helps${list.length === 3 ? ' three' : ''}${cls}">${list.map(([what, title, text], i) => `<article class="help" style="--i:${i}"><div class="help-band ${band(what, tone)}"><span class="help-mark">${mark(what)}</span></div><h2 class="help-title">${title}</h2><p>${text}</p></article>`).join('')}</div>`
+export const helps = (list, tone = 'reddit', cls = '') => `<div class="wrap helps${list.length === 3 ? ' three' : ''}${cls}">${list.map(([what, title, text], i) => `<article class="help" style="--i:${i}"><div class="help-band ${band(what, tone)}"><span class="help-mark">${mark(what)}</span></div><p class="help-title">${title}</p><p>${text}</p></article>`).join('')}</div>`

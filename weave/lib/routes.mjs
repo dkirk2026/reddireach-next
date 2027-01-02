@@ -6,10 +6,20 @@ export const ROUTES = {
   home: 'weave.html', reddit: 'weave-reddit.html', ads: 'weave-reddit-ads.html', youtube: 'weave-youtube.html', geo: 'weave-ai-search.html',
   seo: 'weave-seo.html', links: 'weave-link-building.html', pricing: 'weave-pricing.html', about: 'weave-about.html', blog: 'weave-blog.html', checklist: 'weave-checklist.html',
   saas: 'weave-saas.html', reputation: 'weave-reputation.html', subreddits: 'weave-subreddits.html',
+  cases: 'weave-case-studies.html',
   confluence: 'weave-case-confluence-retreats.html', knew: 'weave-case-knew-health.html', protoface: 'weave-case-protoface.html',
+  freeAudit: 'weave-free-audit.html',
   privacy: 'weave-privacy.html', terms: 'weave-terms.html', cookies: 'weave-cookies.html', shadowban: 'weave-shadowban-checker.html', missing: 'weave-404.html'
 }
-const PATHS = {home: '/', reddit: '/services/reddit', ads: '/services/advertising', youtube: '/services/youtube', geo: '/services/geo', seo: '/services/seo', links: '/services/link-building', pricing: '/pricing', about: '/about', blog: '/blog', checklist: '/checklist', saas: '/industries/saas', reputation: '/services/reddit-reputation-management', /* proposed, like YouTube's: no live page yet (Filipe, 27 Dec 2026) */ subreddits: '/services/subreddit-management', /* proposed: the live site has no case studies yet */ confluence: '/case-studies/confluence-retreats', knew: '/case-studies/knew-health', protoface: '/case-studies/protoface', privacy: '/privacy', terms: '/terms', cookies: '/cookies', shadowban: '/tools/reddit-shadowban-checker', missing: '/404'}
+const PATHS = {
+  home: '/', reddit: '/services/reddit', ads: '/services/advertising', youtube: '/services/youtube', geo: '/services/geo',
+  seo: '/services/seo', links: '/services/link-building', pricing: '/pricing', about: '/about', blog: '/blog', checklist: '/checklist',
+  saas: '/industries/saas', reputation: '/services/reddit-reputation-management', subreddits: '/services/subreddit-management',
+  cases: '/case-studies',
+  confluence: '/case-studies/confluence-retreats', knew: '/case-studies/knew-health', protoface: '/case-studies/protoface',
+  freeAudit: '/free-audit',
+  privacy: '/privacy', terms: '/terms', cookies: '/cookies', shadowban: '/tools/reddit-shadowban-checker', missing: '/404'
+}
 export const livePath = file => {
   const key = Object.keys(ROUTES).find(k => ROUTES[k] === file)
   if (key) return PATHS[key]

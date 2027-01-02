@@ -8,11 +8,7 @@ import {missingPage} from './more-pages.mjs'
 export const GA_ID = 'G-C3W16CY6DX'
 export const ASSETS = '/weave/'
 
-const ANALYTICS = `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>`
-  + `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`
-  + `document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var u;`
-  + `try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}var h=u.hostname.toLowerCase();`
-  + `if(h==='calendly.com'||h.endsWith('.calendly.com'))gtag('event','book_call',{link_url:a.getAttribute('href'),page_path:location.pathname})},true)</script>`
+export const ANALYTICS = `<script>(function(){var h=location.hostname.toLowerCase();if(h!=='reddireach.com'&&h!=='www.reddireach.com')return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}');document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}var d=u.hostname.toLowerCase();if(d==='calendly.com'||d.endsWith('.calendly.com'))gtag('event','book_call',{link_url:a.getAttribute('href'),page_path:location.pathname})},true)})()</script>`
 
 const NOINDEX = '<meta name="robots" content="noindex">'
 const PRELOAD = '<link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>'

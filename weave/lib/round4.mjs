@@ -54,7 +54,7 @@ const SITES = `<div class="peek"><ul class="sites">${[['google.svg', 'Google'], 
 const WAYS = [[AD, 'ads', 'Reach the ones who haven’t asked yet', 'Reddit ads in the communities where your buyers already spend time, aimed at people ready to choose.'], [SITES, 'links', 'Get quoted beyond Reddit too', 'Links and mentions on the sites Google and AI already lean on, so your name turns up in more places.']]
 export const go = (label, href) => `<a class="go" href="${href}">${label}${icon('arrow', 16)}</a>`
 export const redditFirst = (grounds, paint, cls = '') => `<section class="part ${cls}" data-ways><div class="wrap">${heading('Reddit first. The rest follows from it.', 'One senior team for the threads, the videos, the ads and the pages AI reads next.')}<div class="ways">
-  <article class="way wide">${paint(grounds[0], join)}<div><h3>Work with an agency Reddit works with</h3><p>We’re an Official Reddit Partner. When an ad is stuck or an account gets restricted, we ask Reddit’s own team instead of a public queue.</p>${go('Reddit marketing', LINKS.reddit)}</div></article>
+  <article class="way wide">${paint(grounds[0], join)}<div><h3>Work with a specialist Reddit team</h3><p>People on our team have run Reddit marketing campaigns for 500+ brands since 2018, following each community’s rules with zero bots or bought votes.</p>${go('Reddit marketing', LINKS.reddit)}</div></article>
   ${WAYS.map(([picture, id, title, text], i) => `<article class="way">${paint(grounds[i + 1], picture)}<div><h3>${title}</h3><p>${text}</p>${go(service(id).name, LINKS[id])}</div></article>`).join('')}</div></div></section>`
 
 const TOOLS4 = [TOOLS[0], ['youtube.svg', 'YouTube', 'Videos and transcripts'], ...TOOLS.slice(1).filter(([, name]) => name !== 'Apollo.io')]

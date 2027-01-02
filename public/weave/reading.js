@@ -15,12 +15,13 @@
       }
     } catch (e) { /* no storage, nothing to clear */ }
     const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)) } catch (e) { /* private browsing keeps nothing */ } }
-    const done = [...root.querySelectorAll('[data-done]')], bar = root.querySelector('[data-bar]'), finish = root.querySelector('[data-finish]')
+    const done = [...root.querySelectorAll('[data-done]')], bar = root.querySelector('[data-bar]'), finish = root.querySelector('[data-finish]'), soft = root.querySelector('[data-soft-nudge]')
 
     function count() {
       const ticked = boxes.filter(b => b.checked).length
       done.forEach(d => { d.textContent = String(ticked) })
       if (bar) bar.style.width = (ticked / boxes.length) * 100 + '%'
+      if (soft) soft.hidden = ticked < 5 || ticked === boxes.length
       if (finish) finish.hidden = ticked !== boxes.length
       root.querySelectorAll('[data-ck-part]').forEach(part => {
         const own = [...part.querySelectorAll('input[data-ck]')], all = own.every(b => b.checked), of = own.filter(b => b.checked).length

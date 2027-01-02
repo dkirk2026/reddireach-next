@@ -1,3 +1,4 @@
+import {LINKS} from './facts.mjs'
 
 const M = {chatgpt: ['chatgpt.svg', 'ChatGPT'], claude: ['claude.svg', 'Claude'], perplexity: ['perplexity.svg', 'Perplexity'], google: ['google.svg', 'Google'], cloudflare: ['cloudflare.svg', 'Cloudflare'], sucuri: ['sucuri.png', 'Sucuri'], reddit: ['reddit.svg', 'Reddit'], g2: ['g2.svg', 'G2'], capterra: ['capterra.svg', 'Capterra'], trustpilot: ['trustpilot.png', 'Trustpilot'], youtube: ['youtube.svg', 'YouTube'], reddireach: ['mark.png', 'ReddiReach'], peekaboo: ['eyes.png', 'AI Peekaboo'], ahrefs: ['ahrefs.png', 'Ahrefs'], schema: ['schema.png', 'Schema.org'], ga: ['ga.svg', 'Google Analytics'], gsc: ['gsc.png', 'Google Search Console']}
 const step = (text, ...marks) => ({text, marks: marks.map(m => M[m])})
@@ -26,73 +27,89 @@ export const CHECKLIST = {
   name: 'GEO checklist', title: 'GEO Checklist for AI Search in 35 Steps',
   meta: 'Use the free GEO checklist to spot blocked pages, outdated prices and gaps in AI answers. Copy all 35 steps with your checkmarks.',
   head: 'GEO checklist for AI search',
-  lead: /* the blog's checklist line opens "Use the free GEO checklist to review crawler access"; eight-word overlap */ 'Use the free GEO checklist to find blocked pages, outdated prices and incorrect details in AI answers. No sign-in required.',
+  lead: 'Use the free GEO checklist to find blocked pages, outdated prices and incorrect details in AI answers. No sign-in required.',
   start: '',
   saved: 'This browser saves your checkmarks if it allows site storage.',
   note: 'Mark each item you’ve reviewed, including any that don’t apply. Keep a separate list of problems.',
   example: '[ ] Answer the main question in the opening paragraph.',
   faqs: [
     ['What does GEO mean?', 'GEO stands for <a href="weave-blog-generative-engine-optimization-for-brands.html">generative engine optimization</a>. It focuses on making your business information easier for AI search tools to find and understand.'],
-    ['Does the checklist scan my website?', 'No. You review your own site and mark each item as you go.'],
+    ['Does the checklist scan my website?', `No. You review your own site and mark each item as you go. Want an automated score first? Run our <a href="${LINKS.freeAudit}">free AI visibility audit</a>.`],
     ['Do I need an account?', 'No. You can copy all 35 steps and your checkmarks without signing in.'],
     ['Where is my progress saved?', 'This browser saves your checkmarks if it allows site storage. Clearing site data can erase your progress. Copy the checklist into a document if you want a separate record.'],
     ['Will completing every step get my brand recommended?', 'No. You can fix access problems and correct outdated information, but you can’t control which businesses an AI assistant recommends.'],
     ['When should I repeat the checks?', 'Repeat the relevant checks when you change your website, prices or product information. Use the same buyer questions when comparing AI answers over time.']
   ],
-  finale: [/* measured: ends on three words or more at every width */ 'Did the checklist turn up a blocked page or an old price?', 'Bring the page or AI answer so we can discuss what to correct first.'],
+  finale: ['Did the checklist turn up a blocked page or an old price?', 'Run an instant AI visibility audit or bring the gaps to a 15-minute call so we can prioritize what to fix first.'],
+  softNudge: 'Finding gaps as you go? Run our free AI visibility audit to score your domain and get prioritized fixes.',
   done: `You’ve reviewed all ${STEPS} steps. Copy the list and record what needs fixing, who will do it and when.`,
   exampleLabel: 'Example of an unchecked step',
   messages: {cleared: 'The checklist has changed since your last visit. Your previous checkmarks have been cleared.', copied: 'Copied'},
   manual: {said: 'We couldn’t copy the list automatically. The text is selected. Choose Copy on your device.', label: 'Your checklist as text', close: 'Close'}
 }
 export const BLOG = {
-  name: 'Blog', title: 'Reddit Marketing Blog for Organic Search and Ads',
-  meta: 'Use the Reddit marketing blog to plan your next AMA, decide when to reply to buyers and find Reddit threads in Google and AI answers.',
-  head: 'Reddit marketing blog for organic search and ads',
-  lead: /* round 5 B line edit 1 declined: it describes what the blog covers (rule 11, review8b) */ 'Use the Reddit marketing blog to find questions buyers ask and see which Reddit threads appear in Google and AI answers.',
+  name: 'Blog', title: 'Reddit Marketing & AI Search Blog for Brands',
+  meta: 'Read practical guides on Reddit marketing, Reddit ads, YouTube SEO, and AI search optimization (GEO) from the ReddiReach team.',
+  head: 'Reddit marketing & AI search blog',
+  lead: 'Practical guides on Reddit marketing, paid Reddit campaigns, YouTube demos, and earning citations in Google and AI answers.',
   asks: {
-    'Reddit strategy': ['Do buyers compare your software on Reddit?', 'Our <a href="weave-saas.html" class="named"><span class="named-start"><img class="logo" src="../assets/logos/reddit.svg" alt="" width="16" height="16">Reddit</span> marketing agency for SaaS</a> can help you respond in those threads.'],
-    'Reddit ads': ['Tell us your monthly ad budget and who you want to reach.', 'We can discuss which Reddit communities to target first.'],
-    'Reddit research and tracking tools': ['Did someone post incorrect information about your business on Reddit?', 'Ask our <a href="weave-reputation.html" class="named"><span class="named-start"><img class="logo" src="../assets/logos/reddit.svg" alt="" width="16" height="16">Reddit</span> reputation management</a> team whether to reply.']
+    'Reddit strategy': ['Do buyers compare your software on Reddit?', 'Our <a href="weave-saas.html">Reddit marketing agency for SaaS</a> helps you answer pricing and switching threads transparently.'],
+    'Reddit ads': ['Tell us your monthly ad budget and who you want to reach.', 'Recommended spend starts at $1,500 a month with flat monthly management from our <a href="weave-reddit-ads.html">Reddit ads agency</a>.'],
+    'Reddit research and tracking tools': ['Did someone post incorrect information about your business on Reddit?', 'Ask our <a href="weave-reputation.html">Reddit reputation management</a> team whether and how to reply.'],
+    'YouTube and video': ['Want your product demos cited by Google and AI answers?', 'See how our <a href="weave-youtube.html">YouTube marketing</a> plan ($2,000 a month) turns buyer questions into cited videos.']
   },
-  finale: [/* the review's "Which competitors do buyers mention on Reddit?" opens on one word at 390 (measured) */ 'Who do buyers compare you to?', 'Tell us which competitor buyers mention most often on sales calls.'],
+  finale: ['Who do buyers compare you to?', 'Tell us which competitor buyers mention most often on sales calls or run a free AI visibility audit.'],
   latest: 'Latest article',
   shown: 6
 }
 
-export const GROUPS = ['Reddit strategy', 'Reddit ads', 'Reddit research and tracking tools', 'Reddit and AI search']
-export const TOPIC_LABEL = {'Reddit research and tracking tools': 'Research tools', 'Reddit and AI search': 'AI search'}
-export const GROUP_NOUN = {'Reddit strategy': ['strategy article', 'strategy articles'], 'Reddit ads': ['ads article', 'ads articles'], 'Reddit research and tracking tools': ['research article', 'research articles'], 'Reddit and AI search': ['AI search article', 'AI search articles']}
-const [STRATEGY, ADS, TOOLS, AI] = GROUPS
+export const GROUPS = ['Reddit strategy', 'Reddit ads', 'Reddit research and tracking tools', 'Reddit and AI search', 'YouTube and video']
+export const TOPIC_LABEL = {'Reddit research and tracking tools': 'Research tools', 'Reddit and AI search': 'AI search', 'YouTube and video': 'YouTube & video'}
+export const TOPIC_ICON = {
+  'Reddit strategy': 'reddit.svg',
+  'Reddit ads': 'reddit.svg',
+  'Reddit research and tracking tools': 'eyes.png',
+  'Reddit and AI search': 'chatgpt.svg',
+  'YouTube and video': 'youtube.svg'
+}
+export const GROUP_NOUN = {
+  'Reddit strategy': ['strategy article', 'strategy articles'],
+  'Reddit ads': ['ads article', 'ads articles'],
+  'Reddit research and tracking tools': ['research article', 'research articles'],
+  'Reddit and AI search': ['AI search article', 'AI search articles'],
+  'YouTube and video': ['YouTube article', 'YouTube articles']
+}
+const [STRATEGY, ADS, TOOLS, AI, YT] = GROUPS
 export const CARDS = {
+  'can-chatgpt-watch-youtube-videos': [YT, 'Can ChatGPT watch YouTube videos?', 'See how ChatGPT reads transcripts, chapters, and video context when deciding what to cite.'],
   'reddit-google-deal': [AI, 'Reddit’s Google data deal', 'Check what Reddit’s agreement with Google covers and which searches to monitor.'],
-  'reddit-ama-for-brands': [STRATEGY, 'Reddit AMA for brands', /* two lines in the strategy grid, which it joined when the 24 Dec post took the featured place (measured) */ /* Danny's card says "Plan who will host your AMA"; eight-word overlap */ 'Pick your AMA host and decide how to follow up on questions left unanswered.'],
+  'reddit-ama-for-brands': [STRATEGY, 'Reddit AMA for brands', 'Pick your AMA host and decide how to follow up on questions left unanswered.'],
   'best-time-to-post-on-reddit': [STRATEGY, 'Best time to post on Reddit', 'Use hourly views from similar posts to find when your audience is active.'],
   'reddit-pro-review': [TOOLS, 'Reddit Pro review', 'Find mentions of your business in Reddit Pro and check how your posts perform.'],
   'best-reddit-ads-agencies': [ADS, 'Reddit ads agencies', 'Compare six Reddit ad agencies and learn what to ask before requesting a quote.'],
   'reddit-verified-profiles': [STRATEGY, 'Reddit verified profiles', 'Find out whether you qualify for a verified Reddit profile and how to apply.'],
-  'how-to-search-reddit': [STRATEGY, 'How to search Reddit', /* Google's date operators read a page's last update (the article's own caution; round 10, B should-fix 5) */ 'Search by author or subreddit, or filter Google results by when pages were updated.'],
+  'how-to-search-reddit': [STRATEGY, 'How to search Reddit', 'Search by author or subreddit, or filter Google results by when pages were updated.'],
   'gummysearch-alternatives': [TOOLS, 'GummySearch alternatives', 'Compare five ways to find buyer questions and monitor Reddit mentions.'],
   'how-to-advertise-on-reddit': [ADS, 'How to advertise on Reddit', 'Choose an audience and set a budget for your first Reddit campaign.'],
   'reddit-answers': [AI, 'Reddit Answers', 'Open the Reddit threads behind an AI answer and check the original replies.'],
   'how-to-get-karma-on-reddit': [STRATEGY, 'How to get Reddit karma', 'Check whether your account has enough karma to post or comment in a subreddit.'],
-  'reddit-statistics': [TOOLS, 'Reddit demographics', /* not 'across countries': the article says the U.S. is the only country Reddit reports (round 10) */ 'Compare Reddit use in the U.S. and abroad, then see how U.S. usage varies by age.'],
+  'reddit-statistics': [TOOLS, 'Reddit demographics', 'Compare Reddit use in the U.S. and abroad, then see how U.S. usage varies by age.'],
   'reddit-api-pricing': [TOOLS, 'Reddit API pricing', 'Check which uses qualify for free Reddit API access and which require a contract.'],
   'reddit-ads-cost': [ADS, 'Reddit ads cost', 'Compare daily and lifetime budgets and see how bidding affects your ad costs.'],
   'reddit-community-management-sop-for-brands': [STRATEGY, 'Reddit community management', 'Decide who moderates your subreddit and who answers customer questions.'],
   'best-reddit-marketing-agencies': [STRATEGY, 'Reddit marketing agencies', 'Compare nine agencies by service and see which publish prices.'],
   'reddit-lead-generation': [STRATEGY, 'Reddit lead generation', 'Find buyers asking for alternatives or describing why they want to switch.'],
-  'reddit-marketing-for-saas': /* the guide's mapped keyword, reddit marketing for saas (round 10, B must-fix 2) */ [STRATEGY, 'Reddit marketing for SaaS', 'Answer buyers’ questions about pricing, product limits and migration.'],
+  'reddit-marketing-for-saas': [STRATEGY, 'Reddit marketing for SaaS', 'Answer buyers’ questions about pricing, product limits and migration.'],
   'how-to-get-chatgpt-to-mention-your-brand-via-reddit-marketing': [AI, 'Brand mentions in ChatGPT', 'Check whether ChatGPT can reach your site and which sources it cites about you.'],
-  'reddit-marketing-for-ecommerce': [STRATEGY, 'Reddit marketing for ecommerce', /* 'free or discounted', the article's words (round 10) */ 'Answer shoppers’ questions, disclose free or discounted products and track ad sales.'],
+  'reddit-marketing-for-ecommerce': [STRATEGY, 'Reddit marketing for ecommerce', 'Answer shoppers’ questions, disclose free or discounted products and track ad sales.'],
   'reddit-analytics-metrics-that-matter-for-saas-and-growth-teams': [TOOLS, 'Reddit analytics', 'Track visits from Reddit, check ad conversions and calculate your return on ad spend.'],
   'ai-search-attribution-in-2026-prove-found-us-on-chatgpt': [AI, 'AI search attribution', 'Compare traffic from AI assistants with what customers say brought them to you.'],
   'how-to-set-up-reddit-keyword-monitoring-for-saas-and-ecommerce': [TOOLS, 'Reddit keyword alerts', 'Track your company name, competitors and phrases customers use to describe problems.'],
   'nicely-network-vs-reddireach': [STRATEGY, 'Nicely Network vs ReddiReach', 'Compare ReddiReach’s monthly prices with Nicely Network’s campaign budgets.'],
-  'reddit-marketing-case-studies': [STRATEGY, 'Reddit campaign case studies', /* the ledger's phrase, so the draft's allowance carries the count (round 10, B must-fix 1) */ 'Compare eight Reddit for Business campaigns and the results each advertiser reported.'],
+  'reddit-marketing-case-studies': [STRATEGY, 'Reddit campaign case studies', 'Compare eight Reddit for Business campaigns and the results each advertiser reported.'],
   'generative-engine-optimization-for-brands': [AI, 'Generative engine optimization', 'Check whether your website and review profiles agree on your business details.'],
   'how-to-optimize-reddit-posts-and-comments-for-ai-search': [AI, 'Reddit comment strategy', 'Answer the buyer’s question directly and explain your connection to the company.'],
-  'subreddit-signals-vs-reddireach-for-reddit-marketing': /* one line beside its related-card siblings at every width (DF19); round 10 kept it: the review's 'vs' left two words on a phone in two posts' related cards, and the tablet cards now sit side by side */ [TOOLS, 'Subreddit Signals or ReddiReach', 'Choose between finding Reddit threads yourself and hiring a team to reply.'],
+  'subreddit-signals-vs-reddireach-for-reddit-marketing': [TOOLS, 'Subreddit Signals or ReddiReach', 'Choose between finding Reddit threads yourself and hiring a team to reply.'],
   'automated-reddit-marketing-tools-what-to-automate-and-avoid': [TOOLS, 'Reddit automation tools', 'Automate Reddit alerts and reports while your team writes the replies.'],
   'reddit-seo': [AI, 'Reddit SEO', 'Find Reddit threads in Google results where buyers still need an answer.'],
   'shadowbanned-on-reddit-2026-fixes-and-safe-posting-system': [STRATEGY, 'Reddit shadowban', 'Check whether Reddit restricted your account or a moderator removed a post.'],
@@ -101,15 +118,91 @@ export const CARDS = {
   'best-reddit-marketing-tools-for-2025-2026-plus-the-exact-moments-to-hire-an-agency-instead': [TOOLS, 'Reddit marketing tools', 'Compare seven Reddit tools and decide when to hire an agency.'],
   'reddit-ai-search-optimization': [AI, 'Reddit AI search optimization', 'Find Reddit threads cited by AI assistants and check for mentions of your business.']
 }
-export const POST_FINALE = ['Which subreddits fit your product?', 'Tell us what you sell and who you want to reach. We’ll discuss the communities and questions worth answering.']
+
+export const POST_FINALE = ['Compare ReddiReach against your shortlist in 15 minutes', 'Bring 3 buyer questions and we will pull live Reddit thread rankings and AI Peekaboo citation data before you commit ($2,000/mo starting plan).']
+
+export const POST_CLUSTERS = {
+  reddit: {
+    sign: 'reddit.svg',
+    label: 'Reddit Marketing',
+    railTitle: 'Turn Reddit threads into pipeline',
+    railLead: 'Human replies in buyer threads plus AI Peekaboo tracking from $2,000/mo.',
+    serviceKey: 'reddit',
+    serviceLabel: 'Reddit marketing services',
+    midHeading: 'See how ReddiReach turns Reddit threads into AI citations',
+    midLead: 'Retainers start at $2,000 a month with human writers, live link reports, and AI Peekaboo included.',
+    proofs: [
+      {client: 'Confluence Retreats', mark: 'confluence-retreats-mark.png', stat: '44% AI answers', sub: 'Up from 33%, plus 9,000 AMA views', href: LINKS.confluence},
+      {client: 'Knew Health', mark: 'knew-health-mark.png', stat: '19% AI Overviews', sub: 'Up from 7% in five weeks', href: LINKS.knew}
+    ],
+    primaryCta: ['Get a free AI visibility audit', LINKS.freeAudit],
+    secondaryCta: ['See plans from $2,000/mo', LINKS.pricing],
+    relatedServices: ['reddit', 'saas', 'subreddits', 'reputation'],
+    finale: ['Compare ReddiReach against your shortlist in 15 minutes', 'Bring 3 buyer questions and we will pull live Reddit thread rankings and AI Peekaboo citation data before you commit ($2,000/mo starting plan).']
+  },
+  ads: {
+    sign: 'reddit.svg',
+    label: 'Reddit Advertising',
+    railTitle: 'Planning a paid Reddit Ads test?',
+    railLead: 'Subreddit targeting, native creative testing, and Pixel tracking from $1,500/mo ad spend.',
+    serviceKey: 'ads',
+    serviceLabel: 'Reddit ads agency',
+    midHeading: 'Need a Reddit Ads team to launch and track your spend?',
+    midLead: 'Recommended ad spend starts at $1,500 a month paid to Reddit, with flat monthly management quoted by ad volume.',
+    proofs: [
+      {client: 'Confluence Retreats', mark: 'confluence-retreats-mark.png', stat: '9,000 AMA views', sub: '44% of tracked AI answers', href: LINKS.confluence},
+      {client: 'Protoface', mark: 'protoface-mark.png', stat: '975 sign-ups', sub: '94% referred by ChatGPT', href: LINKS.protoface}
+    ],
+    primaryCta: ['Request a Reddit Ads quote', LINKS.book],
+    secondaryCta: ['Explore Reddit Ads services', LINKS.ads],
+    relatedServices: ['ads', 'reddit', 'saas', 'geo'],
+    finale: ['Where should your first Reddit ads run?', 'Bring your target subreddits and monthly budget ($1,500/mo recommended minimum spend) for a tailored launch plan and flat management quote.']
+  },
+  youtube: {
+    sign: 'youtube.svg',
+    label: 'YouTube Marketing',
+    railTitle: 'Get your product demos cited by AI',
+    railLead: 'YouTube Growth ($2,000/mo): scripts, AI-indexed chapters, and production support.',
+    serviceKey: 'youtube',
+    serviceLabel: 'YouTube marketing',
+    midHeading: 'YouTube is the #2 source cited in AI answers (11.4%)',
+    midLead: 'Our $2,000/mo YouTube Growth plan pairs buyer-question scripts and AI-ready chapters with AI Peekaboo tracking.',
+    proofs: [
+      {client: 'Knew Health', mark: 'knew-health-mark.png', stat: '47 member videos', sub: 'Helped lift AI Overviews from 7% to 19%', href: LINKS.knew},
+      {client: 'Confluence Retreats', mark: 'confluence-retreats-mark.png', stat: '44% AI answers', sub: 'Measured across 71 buyer prompts', href: LINKS.confluence}
+    ],
+    primaryCta: ['Get a free AI visibility audit', LINKS.freeAudit],
+    secondaryCta: ['Explore YouTube Growth', LINKS.youtube],
+    relatedServices: ['youtube', 'geo', 'reddit', 'seo'],
+    finale: ['Which buyer questions need a product demo video?', 'Bring your channel link and top sales questions. We will map the missing videos Google and AI cite today.']
+  },
+  geo: {
+    sign: 'chatgpt.svg',
+    label: 'AI Search & GEO',
+    railTitle: 'Check what ChatGPT says about you',
+    railLead: 'AI Search Optimization ($5,000/mo): Reddit, 8 monthly articles, SEO, and AI Peekaboo.',
+    serviceKey: 'geo',
+    serviceLabel: 'AI search optimization (GEO)',
+    midHeading: 'Turn AI answers into measurable sign-ups and citations',
+    midLead: 'AI Search Optimization ($5,000/mo) combines Reddit Growth, 8 monthly articles, technical SEO, link outreach, and AI Peekaboo tracking across 6+ platforms.',
+    proofs: [
+      {client: 'Protoface', mark: 'protoface-mark.png', stat: '975 sign-ups', sub: '94% from ChatGPT in under 10 weeks', href: LINKS.protoface},
+      {client: 'Confluence Retreats', mark: 'confluence-retreats-mark.png', stat: '33% to 44% AI', sub: 'Tracked in AI Peekaboo over 6 weeks', href: LINKS.confluence}
+    ],
+    primaryCta: ['Get a free AI visibility audit', LINKS.freeAudit],
+    secondaryCta: ['See AI Search Optimization', LINKS.geo],
+    relatedServices: ['geo', 'reddit', 'seo', 'links'],
+    finale: ['See where ChatGPT and Google AI leave your brand out', 'Run a free AI visibility audit now or bring 3 buyer prompts to a 15-minute review with live AI Peekaboo data.']
+  }
+}
 
 export const AUTHOR_PAGE = {
   'danny-kirk': {
     eyebrow: 'Founder and Reddit strategist', title: 'Danny Kirk, ReddiReach Founder and Reddit Strategist',
-  meta: 'Danny Kirk leads Reddit strategy at ReddiReach. Find out how to choose a subreddit, check its rules and decide when to reply to buyers.',
-    service: `Our <a href="weave-reddit.html" class="named"><span class="named-start"><img class="logo" src="../assets/logos/reddit.svg" alt="" width="16" height="16">Reddit</span> marketing services</a> include choosing subreddits, managing your profile and replying to buyers.`,
+    meta: 'Danny Kirk leads Reddit strategy at ReddiReach. Find out how to choose a subreddit, check its rules and decide when to reply to buyers.',
+    service: `Our <a href="weave-reddit.html">Reddit marketing services</a> include choosing subreddits, managing your profile and replying to buyers.`,
     nudge: 'Bring a Reddit thread you’re unsure about replying to.', helps: 'When should your company reply on Reddit?', heard: 'Danny on Reddit marketing and AI search', featured: 'Podcast interviews with Danny Kirk', articles: 'Danny’s latest articles about Reddit',
-    finale: [/* ends on three words at every width (measured) */ 'Which subreddits should your company reply in?', 'Bring a thread where buyers compare your product with a competitor. We can discuss where your company could reply.'],
+    finale: ['Which subreddits should your company reply in?', 'Bring a thread where buyers compare your product with a competitor. We can discuss where your company could reply.'],
     ask: ['Which customer questions keep coming up on Reddit?', 'Bring a recurring question about your prices or returns. We can discuss how to answer it publicly.'],
     cards: {
       'reddit-google-deal': 'Check which Reddit threads appear when buyers search Google for your product.',
@@ -122,15 +215,15 @@ export const AUTHOR_PAGE = {
     meta: 'John Rice is a partner at ReddiReach and co-founded AI Peekaboo. Check which products AI assistants recommend and which sources they cite.',
     service: `Our <a href="weave-ai-search.html">AI search optimization agency</a> tracks how AI answers the questions your buyers ask.`,
     nudge: 'Bring a ChatGPT recommendation that mentions a competitor and leaves your product out.', helps: 'Which products does AI recommend to your buyers?', heard: '', featured: 'John’s interviews, writing and projects', articles: '',
-    finale: [/* ends on three words at every width (measured) */ 'Who does AI recommend instead of you?', 'Bring an AI answer that recommends a competitor so we can review its sources.'],
+    finale: ['Who does AI recommend instead of you?', 'Bring an AI answer that recommends a competitor so we can review its sources.'],
     ask: ['Did two AI assistants recommend different products?', 'Bring both answers and the pages they cite.']
   },
   'filipe-lins-duarte': {
     eyebrow: 'Partner, client strategy', title: 'Filipe Lins Duarte, ReddiReach Partner for Client Strategy',
     meta: 'Filipe Lins Duarte is a partner at ReddiReach and leads client strategy. Use questions from sales calls to check how ChatGPT compares your product.',
-    service: /* round 3 B should-fix 8; Pricing's keyword since 29 Dec 2026 */ `Compare our <a href="weave-pricing.html">organic search pricing</a> to see which plan includes SEO and AI crawler tracking.`,
+    service: `Compare our <a href="weave-pricing.html">Reddit marketing and AI search pricing</a> to see which plan includes SEO and AI crawler tracking.`,
     nudge: 'Bring a product question you hear on sales calls.', helps: 'Check what ChatGPT tells your buyers', heard: 'Filipe on sales and AI search', featured: 'Filipe’s writing, awards and press', articles: '',
-    finale: /* round 3 B should-fix 9: follows the page's ChatGPT steps */ ['What does ChatGPT say about switching to your product?', 'Ask ChatGPT what it takes to switch to your product. We can compare its answer with your prices and what customers need to do.'],
+    finale: ['What does ChatGPT say about switching to your product?', 'Ask ChatGPT what it takes to switch to your product. We can compare its answer with your prices and what customers need to do.'],
     ask: ['Did ChatGPT leave out a feature buyers care about?', 'Bring the answer and your published product details.']
   }
 }
@@ -144,7 +237,7 @@ export const AUTHORS = [
     "role": "Founder and Reddit strategist",
     "otherRole": "Founder of ReddiReach",
     "photo": "danny-kirk.jpeg",
-    "storyTitle": /* positioning round 5 B S2, ends on three words at 390 (measured) */ "How Danny came to start ReddiReach",
+    "storyTitle": "How Danny came to start ReddiReach",
     "summary": "Danny Kirk founded ReddiReach. He helps you choose which Reddit conversations to join and when to reply.",
     "highlights": [
       {

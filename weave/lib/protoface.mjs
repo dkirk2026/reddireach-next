@@ -30,7 +30,7 @@ export const PROTOFACE = {
     client: 'An AI video studio', period: '2 Oct to 9 Dec 2026',
     measured: [[mark, 'Protoface'], ['gsc.png', 'Search Console'], ['ga.svg', 'Google Analytics'], ['eyes.png', 'AI&nbsp;Peekaboo']]
   },
-  services: ['geo', 'seo'],
+  services: ['geo', 'seo', 'saas'],
   challenge: 'Almost everyone who found Protoface on Google already knew its name. Just three of 1,407 clicks with a recorded search term came from a search without the brand.',
   approach: 'We built pages around the use cases people described when asking AI for help. Each page paired a finished video with a prompt visitors could try in the studio.',
   work: [
@@ -64,7 +64,7 @@ export const PROTOFACE = {
       title: 'Did new users make a video?',
       lead: 'Protoface checked the first group of accounts on 26 October. Nearly two in three people had finished a video, and nearly one in three had exported at least two.',
       figures: [[firstGroup, 'people signed up in the first group'], [completed, 'finished at least one video'], [repeat, 'exported two or more videos']],
-      note: `Protoface recorded 6 of the ${total} new accounts as paying when it exported the data. Later purchases are outside this count. Google Analytics counted visits separately. The search baseline covers the 90 days ending 21 September.`
+      note: `Protoface is a freemium AI video studio; it recorded 6 of the ${total} new accounts as paying at the time of the 9 December export, with later upgrades outside that window. Google Analytics counted visits separately. The search baseline covers the 90 days ending 21 September.`
     },
     visibility: {
       title: 'Links in AI answers',

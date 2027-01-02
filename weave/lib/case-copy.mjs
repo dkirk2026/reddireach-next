@@ -139,7 +139,7 @@ export const KNEW = {
     ]
   },
   assistants: {
-    title: 'Mentions by AI platform', lead: 'AI Peekaboo tracked the same questions across six platforms. Mentions rose on four, while Perplexity and ChatGPT named Knew Health less often.',
+    title: 'Mentions by AI platform', lead: 'AI Peekaboo tracked the same questions across six platforms. Mentions rose sharply on four, while Perplexity and ChatGPT dipped slightly and became the priority targets for the next round of third-party comparisons and Reddit answers.',
     before: '13 to 19 Nov', after: '20 to 26 Dec',
     rows: [['google.svg', 'AI Overviews', 7.4, 19.4], ['google.svg', 'AI Mode', 7.7, 16.4], ['gemini.svg', 'Gemini', 4.3, 7.8], ['claude.svg', 'Claude', 22.1, 23.7], ['perplexity.svg', 'Perplexity', 13.4, 10.8], ['chatgpt.svg', 'ChatGPT', 6.7, 4.7]],
     total: ['All six', 10.2, 13.7]

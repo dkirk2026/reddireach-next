@@ -1,5 +1,4 @@
 import {INDEX, INDEX_NOTE, LINKS, MODELS, YOUTUBE} from './facts.mjs'
-import {markName} from './marks.mjs'
 import {button, heading, industryPick, percent} from './parts.mjs'
 import {strips} from './round4.mjs'
 import {logo} from './weave-windows.mjs'
@@ -17,4 +16,9 @@ export const indexNote = (linked = true) => `<p class="source" data-shared="inde
 export const INDUSTRIES = INDEX.industries.length
 export const assistantStrips = (title = 'How often AI answers cite Reddit and YouTube', id = START, lead = `Across ${INDUSTRIES} industries, the AI Visibility Index recorded how often each AI product linked to Reddit or YouTube. Pick an industry to compare the five products.`, linked = true) => `<section class="part wash" data-industry="${id}" data-strips><div class="wrap"><div class="split">${heading(title, lead)}<div class="pick-box">${industryPick(id, 'Industry, by answers citing Reddit')}<small class="pick-note">Answers citing Reddit, by industry</small></div></div>${strips(five(id), 'Five assistants').replace('<div class="strips"', '<div class="strips" data-shared="index-strips"')}${indexNote(linked)}</div></section>`
 
-export const finale = (question, lead) => `<section class="ending"><div class="wrap"><p class="ending-title">${markName(question)}</p><p class="lead">${lead}</p><div data-knot>${button('Book a call')}</div></div></section>`
+export const finale = (question, lead, links = []) => {
+  const actionsHtml = links.length
+    ? `<div class="actions middle finale-actions">${links.map(([label, href, cls = 'main']) => button(label, href, cls)).join('')}</div>`
+    : `<div class="actions middle finale-actions">${button('Book a call')}${button('Free AI visibility audit', LINKS.freeAudit, 'line')}</div>`
+  return `<section class="ending"><div class="wrap"><p class="ending-title">${question}</p><p class="lead">${lead}</p><div data-knot>${actionsHtml}</div></div></section>`
+}
